@@ -2,10 +2,10 @@ event_id,first_seen_utc,last_seen_utc,times_seen,lines,category_id,title,descrip
 ftazS_1017625,2026-11-20T12:02:19Z,2026-12-23T09:31:39Z,93,WLB|62|1,1,Kliebergasse,"Bahnsteig Linie 1 Richtung Stefan-Fadinger-Platz, Linie 62 Richtung Lainz, Badner Bahn Richtung Baden - Ausgang Kliebergasse / Gassergasse",2027-01-25T20:45:00.000+0100,2027-01-26T00:45:00.000+0100,831|1715|1715
 ftazS_1017626,2026-11-20T12:02:19Z,2026-12-22T10:57:26Z,89,18,1,Kliebergasse,18 Bahnsteig Richtung Burggasse - Ausgang Kliebergasse,2027-01-26T01:15:00.000+0100,2027-01-26T05:15:00.000+0100,831
 ftazS_520,2026-11-20T12:02:19Z,2026-11-30T08:11:33Z,2,U6,1,Handelskai,U6 Bahnsteig Richtung Siebenhirten - Ausgang Engerthstraße,2026-12-14T01:15:00.000+0100,2026-12-14T05:15:00.000+0100,4648
-ftazS_566,2026-11-20T12:02:19Z,2026-12-29T12:13:05Z,118,U4,1,Pilgramgasse,Fahrtrichtung U4 Heiligenstadt. - Ausgang Ramperstorffergasse,,,4417
+ftazS_566,2026-11-20T12:02:19Z,2026-12-29T19:58:31Z,119,U4,1,Pilgramgasse,Fahrtrichtung U4 Heiligenstadt. - Ausgang Ramperstorffergasse,,,4417
 ftazS_711,2026-11-20T12:02:19Z,2026-12-28T03:03:04Z,74,U1,1,Keplerplatz,U1 Mittelbahnsteig - Ausgang Keplerplatz,2027-01-26T20:45:00.000+0100,2027-01-27T00:45:00.000+0100,4103|4126
-ftazS_627,2026-11-20T12:02:19Z,2026-12-29T12:13:05Z,118,U2,1,Rathaus,U2 Bahnsteig Richtung Seestadt - Ausgang Rathaus,,,4210
-ftazS_1303911,2026-11-20T12:02:19Z,2026-12-29T12:13:05Z,39,U2,1,Schottentor,Passage - Ausgang Universitätsring,,,4203|4212
+ftazS_627,2026-11-20T12:02:19Z,2026-12-29T19:58:31Z,119,U2,1,Rathaus,U2 Bahnsteig Richtung Seestadt - Ausgang Rathaus,,,4210
+ftazS_1303911,2026-11-20T12:02:19Z,2026-12-29T19:58:31Z,40,U2,1,Schottentor,Passage - Ausgang Universitätsring,,,4203|4212
 I20261120-0007,2026-11-20T12:02:19Z,2026-11-20T12:02:19Z,1,1|2|D|71,2,"1, D, 71, 2: Demonstration","Linie 1: Umleitung in Richtung Reumannplatz U Wende über Börse und Umleitung bis Resselgasse über Schwedenplatz U und Schwarzenbergplatz. Einstieg am Karlsplatz U (bei Linie 4A) möglich. Umleitung in Richtung Prater Hauptallee zwischen Karlsplatz U und Julius-Raab-Platz über Schwarzenbergplatz und Stubentor U. Fahrgäste zwischen Börse und Schwedenplatz mit dem Ziel Prater Hauptallee müssen am Julius-Raab-Platz in einen anderen Zug der Linie 1 umsteigen. Linie 2: Umleitung in beiden Richtungen zwischen Parlament, U Volkstheater und Rathaus U über die Reichsratsstraße. Richtung Dornbach: Haltestelle Parlament, U Volkstheater: Die Züge halten in der Haltestelle der Linie 46. Richtung Friedrich-Engels-Platz: Parlament, U Volkstheater: Die Züge halten in der Bedarfshaltestelle am Burgring nach der Bellariastraße. Linie D: Umleitung in beiden Richtungen zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Ersatz: Linien U1, U2 und U3. Voraussichtliche Dauer: Nicht absehbar. Grund: Demonstration im Bereich Universitätsring.",2026-11-20T10:54:00.000+0100,,
 I20261120-0009,2026-11-20T12:02:19Z,2026-11-20T12:02:19Z,1,3A,2,3A: Verkehrsüberlastung,Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.,2026-11-20T12:05:00.000+0100,,
 I20261020-0029,2026-11-20T12:02:19Z,2026-12-04T22:57:11Z,39,1,2,1: Gleisbauarbeiten,"Linie 1: Betrieb nur zwischen Prater Hauptallee und Knöllgasse. Weiterfahrt zum Reumannplatz U. Ersatz: Linien 7A und 65A. Voraussichtliche Dauer: 05. Dezember 2026, 04:00 Uhr. Grund: Gleisbauarbeiten im Bereich Stefan-Fadinger-Platz.",2026-10-20T11:58:00.000+0200,2026-12-05T04:00:00.000+0100,
@@ -29,7 +29,7 @@ R1883-101,2026-11-20T12:02:19Z,2026-12-18T07:12:14Z,41,1,3,"Weichenschaden
 Betrieb ab Knöllgasse",Weichenschaden  Betrieb ab Knöllgasse,2026-12-18T07:56:25.000+0100,2026-12-18T08:59:00.000+0100,1883
 R1881-101,2026-11-20T12:02:19Z,2026-12-04T22:57:11Z,39,1,3,"Gleisbauarbeiten
 Betrieb ab Knöllgasse",Gleisbauarbeiten Betrieb ab Knöllgasse,2026-12-03T00:00:22.000+0100,2026-12-04T23:59:59.000+0100,1881
-R3886-480,2026-11-20T12:02:19Z,2026-12-29T12:13:05Z,119,80A,3,"Bauarbeiten
+R3886-480,2026-11-20T12:02:19Z,2026-12-29T19:58:31Z,120,80A,3,"Bauarbeiten
 Betrieb ab Vivariumstraße 2",Bauarbeiten Betrieb ab Vivariumstraße 2,2026-12-29T00:00:04.000+0100,2026-12-29T23:59:59.000+0100,3886
 R2373-126,2026-11-20T12:02:19Z,2026-12-11T17:30:01Z,56,26,3,"Züge halten in
 Tokiostraße",Züge halten in Tokiostraße,2026-12-11T00:00:11.000+0100,2026-12-11T23:59:59.000+0100,2373
@@ -53,7 +53,7 @@ R2343-125,2026-11-20T12:02:19Z,2026-12-11T17:30:01Z,56,25,3,"Linien 25 und 26
 Betrieb ab Josef-Baumann-Gasse",Linien 25 und 26 Betrieb ab Josef-Baumann-Gasse,2026-12-11T00:00:11.000+0100,2026-12-11T23:59:59.000+0100,2343
 R2378-627,2026-11-20T12:02:19Z,2026-12-02T07:58:08Z,35,26E,3,"Busse halten
 Satzingerweg 41",Busse halten Satzingerweg 41,2026-12-02T00:00:12.000+0100,2026-12-02T23:59:59.000+0100,2378
-R293-474,2026-11-20T12:02:19Z,2026-12-29T12:13:05Z,119,74A,3,"Bauarbeiten
+R293-474,2026-11-20T12:02:19Z,2026-12-29T19:58:31Z,120,74A,3,"Bauarbeiten
 Einstieg Leberstraße vor S-Bahn-Gebäude",Bauarbeiten Einstieg Leberstraße vor S-Bahn-Gebäude,2026-12-29T00:00:03.000+0100,2026-12-29T23:59:59.000+0100,293
 R318-437,2026-11-20T12:02:19Z,2026-12-09T19:14:33Z,53,37A,3,"Bauarbeiten
 Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",Bauarbeiten Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A),2026-12-03T00:00:21.000+0100,2026-12-09T23:59:59.000+0100,318
@@ -135,11 +135,11 @@ R49-102,2026-11-20T12:02:19Z,2026-12-05T13:17:35Z,4,2,3,"Demonstration
 Züge halten gegenüber bei Linie 1 Richtung Prater",Demonstration Züge halten gegenüber bei Linie 1 Richtung Prater,2026-12-05T12:21:09.000+0100,2026-12-05T17:00:00.000+0100,49
 R15-102,2026-11-20T12:02:19Z,2026-12-05T13:17:35Z,2,2,3,"Demonstration
 Züge halten vor Parlament",Demonstration Züge halten vor Parlament,2026-12-05T12:20:09.000+0100,2026-12-05T17:00:00.000+0100,15
-S16,2026-11-20T12:02:19Z,2026-12-29T12:13:05Z,118,,3,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T13:56:00.000+0200,2026-12-31T13:56:00.000+0100,16
-S48,2026-11-20T12:02:19Z,2026-12-29T12:13:05Z,118,,3,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T13:59:00.000+0200,2026-12-31T13:59:00.000+0100,48
-S2108,2026-11-20T12:02:19Z,2026-12-29T12:13:05Z,118,,3,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T14:07:00.000+0200,2026-12-31T14:07:00.000+0100,2108
-S2131,2026-11-20T12:02:19Z,2026-12-29T12:13:05Z,118,,3,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T14:07:00.000+0200,2026-12-31T14:07:00.000+0100,2131
-S4644,2026-11-20T12:02:19Z,2026-12-29T12:13:05Z,118,,3,Sperre Bahnsteig Richtung Floridsdorf,Sperre Bahnsteig Richtung Floridsdorf,2026-09-14T04:00:00.000+0200,2026-12-31T23:59:00.000+0100,4644
+S16,2026-11-20T12:02:19Z,2026-12-29T19:58:31Z,119,,3,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T13:56:00.000+0200,2026-12-31T13:56:00.000+0100,16
+S48,2026-11-20T12:02:19Z,2026-12-29T19:58:31Z,119,,3,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T13:59:00.000+0200,2026-12-31T13:59:00.000+0100,48
+S2108,2026-11-20T12:02:19Z,2026-12-29T19:58:31Z,119,,3,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T14:07:00.000+0200,2026-12-31T14:07:00.000+0100,2108
+S2131,2026-11-20T12:02:19Z,2026-12-29T19:58:31Z,119,,3,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T14:07:00.000+0200,2026-12-31T14:07:00.000+0100,2131
+S4644,2026-11-20T12:02:19Z,2026-12-29T19:58:31Z,119,,3,Sperre Bahnsteig Richtung Floridsdorf,Sperre Bahnsteig Richtung Floridsdorf,2026-09-14T04:00:00.000+0200,2026-12-31T23:59:00.000+0100,4644
 ftazS_18,2026-11-20T19:16:10Z,2026-11-23T02:44:03Z,10,U3,1,Erdberg,U3 Mittelbahnsteig - Ausgang Franzosengraben,2026-12-16T01:15:00.000+0100,2026-12-16T05:15:00.000+0100,4900|4917
 ftazS_736,2026-11-20T19:16:10Z,2026-12-21T00:54:45Z,20,U3,1,Gasometer,U3 Bahnsteig Richtung Ottakring - Ausgang Gasometer/Modecenterstraße,2027-01-13T01:15:00.000+0100,2027-01-13T05:15:00.000+0100,4941
 ftazS_1017627,2026-11-20T19:16:10Z,2026-12-17T13:36:26Z,3,WLB|18|62|1,1,Kliebergasse,"1 Bahnsteig Richtung Prater Hauptallee, 18 Bahnsteig Richtung Schlachthausgasse, 62 und Badner Bahn Bahnsteig Richtung Oper, Karlsplatz - Ausgang Landgutgasse",2027-01-26T20:45:00.000+0100,2027-01-27T00:45:00.000+0100,1715|849|831|831
@@ -3223,7 +3223,7 @@ R406-111,2026-11-26T12:25:05Z,2026-11-26T12:25:05Z,1,11,3,"Weichenstörung
 Betrieb ab Enkplatz, Grillgasse","Weichenstörung Betrieb ab Enkplatz, Grillgasse",2026-11-26T12:18:41.000+0100,2026-11-26T16:18:00.000+0100,406
 R408-111,2026-11-26T12:25:05Z,2026-11-26T12:25:05Z,1,11,3,"Weichenstörung
 Betrieb ab Enkplatz, Grillgasse","Weichenstörung Betrieb ab Enkplatz, Grillgasse",2026-11-26T12:18:41.000+0100,2026-11-26T16:18:00.000+0100,408
-R1933-111,2026-11-26T12:25:05Z,2026-12-29T12:13:05Z,3,11,3,"Gleisschaden
+R1933-111,2026-11-26T12:25:05Z,2026-12-29T19:58:31Z,4,11,3,"Gleisschaden
 Züge halten bei Li. 6 Ri. Geiereckstraße",Gleisschaden Züge halten bei Li. 6 Ri. Geiereckstraße,2026-12-29T11:53:31.000+0100,2026-12-29T23:45:00.000+0100,1933
 R764-414,2026-11-26T12:25:05Z,2026-12-08T20:52:11Z,2,14A,3,"Fahrtbehinderung
 Falschparker",Fahrtbehinderung Falschparker,2026-12-08T21:37:34.000+0100,2026-12-08T22:37:00.000+0100,764
@@ -3805,9 +3805,9 @@ R666-414,2026-12-04T15:55:17Z,2026-12-04T15:55:17Z,1,14A,3,"Falschparker
 Umleitung bis Pilgramgasse > ",Falschparker Umleitung bis Pilgramgasse >,2026-12-04T15:59:56.000+0100,2026-12-04T16:58:00.000+0100,666
 R668-414,2026-12-04T15:55:17Z,2026-12-22T17:51:00Z,2,14A,3,"Fahrtbehinderung
 Falschparker",Fahrtbehinderung Falschparker,2026-12-22T18:36:31.000+0100,2026-12-22T19:35:00.000+0100,668
-R1932-111,2026-12-04T15:55:17Z,2026-12-29T12:13:05Z,2,11,3,"Gleisschaden
+R1932-111,2026-12-04T15:55:17Z,2026-12-29T19:58:31Z,3,11,3,"Gleisschaden
 Betrieb ab Quellenplatz",Gleisschaden Betrieb ab Quellenplatz,2026-12-29T11:53:01.000+0100,2026-12-29T23:45:00.000+0100,1932
-R1931-111,2026-12-04T15:55:17Z,2026-12-29T12:13:05Z,2,11,3,"Gleisschaden
+R1931-111,2026-12-04T15:55:17Z,2026-12-29T19:58:31Z,3,11,3,"Gleisschaden
 Betrieb ab Quellenplatz",Gleisschaden Betrieb ab Quellenplatz,2026-12-29T11:53:01.000+0100,2026-12-29T23:45:00.000+0100,1931
 I20261204-0049-F01,2026-12-04T22:57:11Z,2026-12-04T22:57:11Z,1,31,2,31: Polizeieinsatz,Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.,2026-12-04T23:36:00.000+0100,2026-12-05T00:12:00.000+0100,
 ftazS_1351712,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,U1,1,Neulaa,beide Fahrtrichtungen - Ausgang Ada Christengasse bzw. Bahnlände,2026-12-08T01:15:00.000+0100,2026-12-08T05:15:00.000+0100,4132|4135
@@ -4033,12 +4033,12 @@ R376-105,2026-12-07T23:30:02Z,2026-12-07T23:30:02Z,1,5,3,"Fahrtbehinderung
 wegen Rettungseinsatz",Fahrtbehinderung wegen Rettungseinsatz,2026-12-08T00:04:38.000+0100,2026-12-08T01:04:00.000+0100,376
 R377-105,2026-12-07T23:30:02Z,2026-12-16T07:42:49Z,2,5,3,"Fahrtbehinderung
 Falschparker",Fahrtbehinderung Falschparker,2026-12-16T08:38:38.000+0100,2026-12-16T09:37:00.000+0100,377
-R381-105,2026-12-07T23:30:02Z,2026-12-07T23:30:02Z,1,5,3,"Fahrtbehinderung
-wegen Polizeieinsatz",Fahrtbehinderung wegen Polizeieinsatz,2026-12-08T00:10:39.000+0100,2026-12-08T01:10:00.000+0100,381
-R380-105,2026-12-07T23:30:02Z,2026-12-07T23:30:02Z,1,5,3,"Fahrtbehinderung
-wegen Polizeieinsatz",Fahrtbehinderung wegen Polizeieinsatz,2026-12-08T00:10:39.000+0100,2026-12-08T01:10:00.000+0100,380
-R379-105,2026-12-07T23:30:02Z,2026-12-07T23:30:02Z,1,5,3,"Fahrtbehinderung
-wegen Polizeieinsatz",Fahrtbehinderung wegen Polizeieinsatz,2026-12-08T00:10:39.000+0100,2026-12-08T01:10:00.000+0100,379
+R381-105,2026-12-07T23:30:02Z,2026-12-29T19:58:31Z,2,5,3,"Fahrtbehinderung
+wegen Rettungseinsatz",Fahrtbehinderung wegen Rettungseinsatz,2026-12-29T20:52:53.000+0100,2026-12-29T21:52:00.000+0100,381
+R380-105,2026-12-07T23:30:02Z,2026-12-29T19:58:31Z,2,5,3,"Fahrtbehinderung
+wegen Rettungseinsatz",Fahrtbehinderung wegen Rettungseinsatz,2026-12-29T20:52:53.000+0100,2026-12-29T21:52:00.000+0100,380
+R379-105,2026-12-07T23:30:02Z,2026-12-29T19:58:31Z,2,5,3,"Fahrtbehinderung
+wegen Rettungseinsatz",Fahrtbehinderung wegen Rettungseinsatz,2026-12-29T20:52:53.000+0100,2026-12-29T21:52:00.000+0100,379
 ftazS_1031284,2026-12-08T08:30:34Z,2026-12-09T05:16:17Z,3,U2,1,Donauspital,U2 Mittelbahnsteig - Ausgang Zschokkegasse,,,4252|4271
 ftazS_2,2026-12-08T20:52:11Z,2026-12-08T20:52:11Z,1,U1,1,Alte Donau,U1 Bahnsteig Richtung Leopoldau - Ausgang Arbeiterstrandbadstraße,,,4125
 ftazS_112,2026-12-08T20:52:11Z,2026-12-08T20:52:11Z,1,U1|U4,1,Schwedenplatz,U1 Mittelbahnsteig - Zwischengeschoss Zugang Aufzug U4 - Ausgang Schwedenplatz,,,4113|4116|4410|4427
@@ -4104,11 +4104,11 @@ R1315-141,2026-12-09T19:14:33Z,2026-12-09T19:14:33Z,1,41,3,"Wasserrohrbruch
 Betrieb ab Gersthof",Wasserrohrbruch Betrieb ab Gersthof,2026-12-09T11:21:46.000+0100,2026-12-09T23:45:00.000+0100,1315
 R1342-142,2026-12-09T19:14:33Z,2026-12-09T19:14:33Z,1,42,3,"Fahrtbehinderung
 Schadhafter PKW",Fahrtbehinderung Schadhafter PKW,2026-12-09T15:44:13.000+0100,2026-12-09T21:15:00.000+0100,1342
-R2254-111,2026-12-09T19:14:33Z,2026-12-29T12:13:05Z,2,11,3,"Fahrtbehinderung
+R2254-111,2026-12-09T19:14:33Z,2026-12-29T19:58:31Z,3,11,3,"Fahrtbehinderung
 Gleisschaden",Fahrtbehinderung Gleisschaden,2026-12-29T11:52:30.000+0100,2026-12-29T23:45:00.000+0100,2254
-R2244-111,2026-12-09T19:14:33Z,2026-12-29T12:13:05Z,2,11,3,"Gleisschaden
+R2244-111,2026-12-09T19:14:33Z,2026-12-29T19:58:31Z,3,11,3,"Gleisschaden
 Betrieb ab Quellenplatz",Gleisschaden Betrieb ab Quellenplatz,2026-12-29T11:53:00.000+0100,2026-12-29T23:45:00.000+0100,2244
-R2231-111,2026-12-09T19:14:33Z,2026-12-29T12:13:05Z,2,11,3,"Gleisschaden
+R2231-111,2026-12-09T19:14:33Z,2026-12-29T19:58:31Z,3,11,3,"Gleisschaden
 Betrieb ab Quellenplatz",Gleisschaden Betrieb ab Quellenplatz,2026-12-29T11:53:00.000+0100,2026-12-29T23:45:00.000+0100,2231
 R898-410,2026-12-09T19:14:33Z,2026-12-09T19:14:33Z,1,10A,3,"Fahrtbehinderung
 Fahrbahnschaden",Fahrtbehinderung Fahrbahnschaden,2026-12-09T17:26:20.000+0100,2026-12-09T23:45:00.000+0100,898
@@ -4144,7 +4144,7 @@ R1453-149,2026-12-09T19:14:33Z,2026-12-26T18:36:04Z,3,49,3,"Fahrtbehinderung
 Fremder Verkehrsunfall",Fahrtbehinderung Fremder Verkehrsunfall,2026-12-26T18:14:08.000+0100,2026-12-26T23:00:00.000+0100,1453
 ftazS_581,2026-12-10T08:19:23Z,2026-12-17T00:27:34Z,2,U4|U1|U2,1,Karlsplatz,U4 Mittelbahnsteig - Karlsplatzpassage,2027-01-13T01:15:00.000+0100,2027-01-13T05:15:00.000+0100,
 ftazS_1031941,2026-12-10T08:19:23Z,2026-12-10T08:19:23Z,1,U3|U6,1,Westbahnhof,U3 Mittelbahnsteig - Ausgang Gerstnerstraße (Aufzugsgruppe),,,4920|4921|4610|4619
-ftazS_1353814,2026-12-10T08:19:23Z,2026-12-23T02:56:15Z,3,U6,1,Bahnhof Meidling,Ausgang Schedifkaplatz - Zwischengeschoß Zugang ÖBB,2027-01-18T01:15:00.000+0100,2027-01-18T05:15:00.000+0100,
+ftazS_1353814,2026-12-10T08:19:23Z,2026-12-29T19:58:31Z,4,U6,1,Bahnhof Meidling,Ausgang Schedifkaplatz - Zwischengeschoß Zugang ÖBB,2027-01-18T01:15:00.000+0100,2027-01-18T05:15:00.000+0100,
 I20261210-0006,2026-12-10T08:19:23Z,2026-12-10T08:19:23Z,1,U2,2,U2: Betriebsstörung,Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.,2026-12-10T07:54:00.000+0100,,
 I20261210-0007,2026-12-10T08:19:23Z,2026-12-10T08:19:23Z,1,1|2|D|71,2,"1, 2, D, 71: Ampelstörung",Linie 1: Unregelmäßige Intervalle in beiden Richtungen. Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Linie D: Unregelmäßige Intervalle in beiden Richtungen. Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Ampelstörung.,2026-12-10T08:03:00.000+0100,2026-12-10T09:35:00.000+0100,55
 ftazS_5,2026-12-11T01:46:55Z,2026-12-17T22:29:34Z,2,U6,1,Alser Straße,"U6 Bahnsteig Richtung Siebenhirten - Ausgang Jörgerstraße, Hernalser Hauptstraße",2027-01-28T20:45:00.000+0100,2027-01-29T00:45:00.000+0100,4606
@@ -4239,7 +4239,7 @@ R3984-403,2026-12-12T08:56:10Z,2026-12-12T08:56:10Z,1,3A,3,"Einkaufssamstag
 Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:41:10.000+0100,2026-12-12T10:40:00.000+0100,3984
 R3986-403,2026-12-12T08:56:10Z,2026-12-12T08:56:10Z,1,3A,3,"Einkaufssamstag
 Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:41:10.000+0100,2026-12-12T10:40:00.000+0100,3986
-ftazS_575,2026-12-13T00:52:05Z,2026-12-29T12:13:05Z,62,U4,1,Schönbrunn,U4 Bahnsteig Richtung Richtung Hütteldorf - Ausgang Schloß Schönbrunn,2027-01-22T01:15:00.000+0100,2027-01-22T05:15:00.000+0100,4426
+ftazS_575,2026-12-13T00:52:05Z,2026-12-29T19:58:31Z,63,U4,1,Schönbrunn,U4 Bahnsteig Richtung Richtung Hütteldorf - Ausgang Schloß Schönbrunn,2027-01-22T01:15:00.000+0100,2027-01-22T05:15:00.000+0100,4426
 I20261213-0013,2026-12-13T14:02:53Z,2026-12-13T14:02:53Z,1,42,2,42: Gleisschaden,Linie 42: Unregelmäßige Intervalle in beiden Richtungen. Grund: Gleisschaden.,2026-12-13T12:44:00.000+0100,,
 R2179-127,2026-12-13T14:02:53Z,2026-12-13T14:02:53Z,1,27,3,"Fahrtbehinderung
 Gleisschaden",Fahrtbehinderung Gleisschaden,2026-12-13T11:22:58.000+0100,2026-12-13T23:59:59.000+0100,2179
@@ -4691,37 +4691,50 @@ I20261227-0029,2026-12-27T19:55:10Z,2026-12-27T19:55:10Z,1,U2,2,U2: Tiere im Gle
 I20261227-0030,2026-12-27T23:25:38Z,2026-12-27T23:25:38Z,1,U6,2,U6: Betriebsstörung,Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.,2026-12-27T23:49:00.000+0100,2026-12-28T01:00:00.000+0100,
 I20261228-0007,2026-12-28T11:20:05Z,2026-12-28T11:20:05Z,1,15A,2,15A: Betriebsstörung,Linie 15A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.,2026-12-28T09:45:00.000+0100,,
 I20261228-0028,2026-12-28T21:37:45Z,2026-12-28T21:37:45Z,1,U3,2,U3: Polizeieinsatz,Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.,2026-12-28T22:34:00.000+0100,,
-ftazS_727,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,U4,1,Roßauer Lände,U4 Bahnsteig Richtung Heiligenstadt - Ausgang Seegasse,,,4431
+ftazS_727,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,U4,1,Roßauer Lände,U4 Bahnsteig Richtung Heiligenstadt - Ausgang Seegasse,,,4431
 I20261229-0007-F02,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,11,2,11: Gleisschaden,Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.,2026-12-29T11:51:00.000+0100,,
-R423-111,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,11,3,"Fahrtbehinderung
+R423-111,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,11,3,"Fahrtbehinderung
 Gleisschaden",Fahrtbehinderung Gleisschaden,2026-12-29T11:52:29.000+0100,2026-12-29T23:45:00.000+0100,423
-R1925-111,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,11,3,"Fahrtbehinderung
+R1925-111,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,11,3,"Fahrtbehinderung
 Gleisschaden",Fahrtbehinderung Gleisschaden,2026-12-29T11:52:31.000+0100,2026-12-29T23:45:00.000+0100,1925
-R1926-111,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,11,3,"Fahrtbehinderung
+R1926-111,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,11,3,"Fahrtbehinderung
 Gleisschaden",Fahrtbehinderung Gleisschaden,2026-12-29T11:52:31.000+0100,2026-12-29T23:45:00.000+0100,1926
-R2258-111,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,11,3,"Gleisschaden
+R2258-111,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,11,3,"Gleisschaden
 Betrieb ab Quellenplatz",Gleisschaden Betrieb ab Quellenplatz,2026-12-29T11:53:00.000+0100,2026-12-29T23:45:00.000+0100,2258
-R2259-111,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,11,3,"Gleisschaden
+R2259-111,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,11,3,"Gleisschaden
 Betrieb ab Quellenplatz",Gleisschaden Betrieb ab Quellenplatz,2026-12-29T11:53:00.000+0100,2026-12-29T23:45:00.000+0100,2259
-R2260-111,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,11,3,"Gleisschaden
+R2260-111,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,11,3,"Gleisschaden
 Betrieb ab Quellenplatz",Gleisschaden Betrieb ab Quellenplatz,2026-12-29T11:53:00.000+0100,2026-12-29T23:45:00.000+0100,2260
-R2232-111,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,11,3,"Gleisschaden
+R2232-111,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,11,3,"Gleisschaden
 Betrieb ab Quellenplatz",Gleisschaden Betrieb ab Quellenplatz,2026-12-29T11:53:00.000+0100,2026-12-29T23:45:00.000+0100,2232
-R1930-111,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,11,3,"Gleisschaden
+R1930-111,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,11,3,"Gleisschaden
 Betrieb ab Quellenplatz",Gleisschaden Betrieb ab Quellenplatz,2026-12-29T11:53:01.000+0100,2026-12-29T23:45:00.000+0100,1930
-R343-170,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,O,3,"Fahrtbehinderung
+R343-170,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,O,3,"Fahrtbehinderung
 Gleisschaden",Fahrtbehinderung Gleisschaden,2026-12-29T11:54:28.000+0100,2026-12-29T23:45:00.000+0100,343
-R1926-170,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,O,3,"Fahrtbehinderung
+R1926-170,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,O,3,"Fahrtbehinderung
 Gleisschaden",Fahrtbehinderung Gleisschaden,2026-12-29T11:54:31.000+0100,2026-12-29T23:45:00.000+0100,1926
-R1925-170,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,O,3,"Fahrtbehinderung
+R1925-170,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,O,3,"Fahrtbehinderung
 Gleisschaden",Fahrtbehinderung Gleisschaden,2026-12-29T11:54:31.000+0100,2026-12-29T23:45:00.000+0100,1925
-R299-170,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,O,3,"Gleisschaden
+R299-170,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,O,3,"Gleisschaden
 Betrieb ab Quellenplatz",Gleisschaden Betrieb ab Quellenplatz,2026-12-29T11:54:58.000+0100,2026-12-29T23:45:00.000+0100,299
-R1930-170,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,O,3,"Gleisschaden
+R1930-170,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,O,3,"Gleisschaden
 Betrieb ab Quellenplatz",Gleisschaden Betrieb ab Quellenplatz,2026-12-29T11:55:01.000+0100,2026-12-29T23:45:00.000+0100,1930
-R1931-170,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,O,3,"Gleisschaden
+R1931-170,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,O,3,"Gleisschaden
 Betrieb ab Quellenplatz",Gleisschaden Betrieb ab Quellenplatz,2026-12-29T11:55:01.000+0100,2026-12-29T23:45:00.000+0100,1931
-R1932-170,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,O,3,"Gleisschaden
+R1932-170,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,O,3,"Gleisschaden
 Betrieb ab Quellenplatz",Gleisschaden Betrieb ab Quellenplatz,2026-12-29T11:55:01.000+0100,2026-12-29T23:45:00.000+0100,1932
-R1933-170,2026-12-29T12:13:05Z,2026-12-29T12:13:05Z,1,O,3,"Gleisschaden
-Züge halten bei Li. 6 Richtung Burggasse, Stadthalle U","Gleisschaden Züge halten bei Li. 6 Richtung Burggasse, Stadthalle U",2026-12-29T11:56:01.000+0100,2026-12-29T23:45:00.000+0100,1933
+R1933-170,2026-12-29T12:13:05Z,2026-12-29T19:58:31Z,2,O,3,"Gleisschaden
+Züge halten bei Li. 6 Ri. Burggasse, Stadthalle U ","Gleisschaden Züge halten bei Li. 6 Ri. Burggasse, Stadthalle U",2026-12-29T11:56:01.000+0100,2026-12-29T23:45:00.000+0100,1933
+I20261229-0027,2026-12-29T19:58:31Z,2026-12-29T19:58:31Z,1,5|12,2,"5, 12: Rettungseinsatz",Linie 5: Fahrtbehinderung in Richtung Praterstern S U. Linie 12: Fahrtbehinderung in Richtung Hillerstraße. Voraussichtliche Dauer: 21:25 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Florianigasse.,2026-12-29T20:51:00.000+0100,2026-12-29T20:53:00.000+0100,358
+I20261229-0027-F01,2026-12-29T19:58:31Z,2026-12-29T19:58:31Z,1,5,2,5: Rettungseinsatz,Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.,2026-12-29T20:51:00.000+0100,2026-12-29T20:53:00.000+0100,358
+I20261229-0027-F02,2026-12-29T19:58:31Z,2026-12-29T19:58:31Z,1,12,2,12: Rettungseinsatz,Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.,2026-12-29T20:51:00.000+0100,2026-12-29T20:53:00.000+0100,358
+R386-105,2026-12-29T19:58:31Z,2026-12-29T19:58:31Z,1,5,3,"Fahrtbehinderung
+wegen Rettungseinsatz",Fahrtbehinderung wegen Rettungseinsatz,2026-12-29T20:52:53.000+0100,2026-12-29T21:52:00.000+0100,386
+R384-105,2026-12-29T19:58:31Z,2026-12-29T19:58:31Z,1,5,3,"Fahrtbehinderung
+wegen Rettungseinsatz",Fahrtbehinderung wegen Rettungseinsatz,2026-12-29T20:52:53.000+0100,2026-12-29T21:52:00.000+0100,384
+R383-105,2026-12-29T19:58:31Z,2026-12-29T19:58:31Z,1,5,3,"Fahrtbehinderung
+wegen Rettungseinsatz",Fahrtbehinderung wegen Rettungseinsatz,2026-12-29T20:52:53.000+0100,2026-12-29T21:52:00.000+0100,383
+R382-105,2026-12-29T19:58:31Z,2026-12-29T19:58:31Z,1,5,3,"Fahrtbehinderung
+wegen Rettungseinsatz",Fahrtbehinderung wegen Rettungseinsatz,2026-12-29T20:52:53.000+0100,2026-12-29T21:52:00.000+0100,382
+R385-105,2026-12-29T19:58:31Z,2026-12-29T19:58:31Z,1,5,3,"Fahrtbehinderung
+wegen Rettungseinsatz",Fahrtbehinderung wegen Rettungseinsatz,2026-12-29T20:52:53.000+0100,2026-12-29T21:52:00.000+0100,385
