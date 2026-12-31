@@ -2,10 +2,10 @@ event_id,first_seen_utc,last_seen_utc,times_seen,lines,category_id,title,descrip
 ftazS_1017625,2026-11-20T12:02:19Z,2026-12-23T09:31:39Z,93,WLB|62|1,1,Kliebergasse,"Bahnsteig Linie 1 Richtung Stefan-Fadinger-Platz, Linie 62 Richtung Lainz, Badner Bahn Richtung Baden - Ausgang Kliebergasse / Gassergasse",2027-01-25T20:45:00.000+0100,2027-01-26T00:45:00.000+0100,831|1715|1715
 ftazS_1017626,2026-11-20T12:02:19Z,2026-12-22T10:57:26Z,89,18,1,Kliebergasse,18 Bahnsteig Richtung Burggasse - Ausgang Kliebergasse,2027-01-26T01:15:00.000+0100,2027-01-26T05:15:00.000+0100,831
 ftazS_520,2026-11-20T12:02:19Z,2026-11-30T08:11:33Z,2,U6,1,Handelskai,U6 Bahnsteig Richtung Siebenhirten - Ausgang Engerthstraße,2026-12-14T01:15:00.000+0100,2026-12-14T05:15:00.000+0100,4648
-ftazS_566,2026-11-20T12:02:19Z,2026-12-31T02:05:34Z,124,U4,1,Pilgramgasse,Fahrtrichtung U4 Heiligenstadt. - Ausgang Ramperstorffergasse,,,4417
+ftazS_566,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,125,U4,1,Pilgramgasse,Fahrtrichtung U4 Heiligenstadt. - Ausgang Ramperstorffergasse,,,4417
 ftazS_711,2026-11-20T12:02:19Z,2026-12-31T02:05:34Z,75,U1,1,Keplerplatz,U1 Mittelbahnsteig - Ausgang Keplerplatz,2027-01-26T20:45:00.000+0100,2027-01-27T00:45:00.000+0100,4103|4126
-ftazS_627,2026-11-20T12:02:19Z,2026-12-31T02:05:34Z,124,U2,1,Rathaus,U2 Bahnsteig Richtung Seestadt - Ausgang Rathaus,,,4210
-ftazS_1303911,2026-11-20T12:02:19Z,2026-12-31T02:05:34Z,45,U2,1,Schottentor,Passage - Ausgang Universitätsring,,,4203|4212
+ftazS_627,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,125,U2,1,Rathaus,U2 Bahnsteig Richtung Seestadt - Ausgang Rathaus,,,4210
+ftazS_1303911,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,46,U2,1,Schottentor,Passage - Ausgang Universitätsring,,,4203|4212
 I20261120-0007,2026-11-20T12:02:19Z,2026-11-20T12:02:19Z,1,1|2|D|71,2,"1, D, 71, 2: Demonstration","Linie 1: Umleitung in Richtung Reumannplatz U Wende über Börse und Umleitung bis Resselgasse über Schwedenplatz U und Schwarzenbergplatz. Einstieg am Karlsplatz U (bei Linie 4A) möglich. Umleitung in Richtung Prater Hauptallee zwischen Karlsplatz U und Julius-Raab-Platz über Schwarzenbergplatz und Stubentor U. Fahrgäste zwischen Börse und Schwedenplatz mit dem Ziel Prater Hauptallee müssen am Julius-Raab-Platz in einen anderen Zug der Linie 1 umsteigen. Linie 2: Umleitung in beiden Richtungen zwischen Parlament, U Volkstheater und Rathaus U über die Reichsratsstraße. Richtung Dornbach: Haltestelle Parlament, U Volkstheater: Die Züge halten in der Haltestelle der Linie 46. Richtung Friedrich-Engels-Platz: Parlament, U Volkstheater: Die Züge halten in der Bedarfshaltestelle am Burgring nach der Bellariastraße. Linie D: Umleitung in beiden Richtungen zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Ersatz: Linien U1, U2 und U3. Voraussichtliche Dauer: Nicht absehbar. Grund: Demonstration im Bereich Universitätsring.",2026-11-20T10:54:00.000+0100,,
 I20261120-0009,2026-11-20T12:02:19Z,2026-11-20T12:02:19Z,1,3A,2,3A: Verkehrsüberlastung,Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.,2026-11-20T12:05:00.000+0100,,
 I20261020-0029,2026-11-20T12:02:19Z,2026-12-04T22:57:11Z,39,1,2,1: Gleisbauarbeiten,"Linie 1: Betrieb nur zwischen Prater Hauptallee und Knöllgasse. Weiterfahrt zum Reumannplatz U. Ersatz: Linien 7A und 65A. Voraussichtliche Dauer: 05. Dezember 2026, 04:00 Uhr. Grund: Gleisbauarbeiten im Bereich Stefan-Fadinger-Platz.",2026-10-20T11:58:00.000+0200,2026-12-05T04:00:00.000+0100,
@@ -29,7 +29,7 @@ R1883-101,2026-11-20T12:02:19Z,2026-12-18T07:12:14Z,41,1,3,"Weichenschaden
 Betrieb ab Knöllgasse",Weichenschaden  Betrieb ab Knöllgasse,2026-12-18T07:56:25.000+0100,2026-12-18T08:59:00.000+0100,1883
 R1881-101,2026-11-20T12:02:19Z,2026-12-04T22:57:11Z,39,1,3,"Gleisbauarbeiten
 Betrieb ab Knöllgasse",Gleisbauarbeiten Betrieb ab Knöllgasse,2026-12-03T00:00:22.000+0100,2026-12-04T23:59:59.000+0100,1881
-R3886-480,2026-11-20T12:02:19Z,2026-12-31T02:05:34Z,125,80A,3,"Bauarbeiten
+R3886-480,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,126,80A,3,"Bauarbeiten
 Betrieb ab Vivariumstraße 2",Bauarbeiten Betrieb ab Vivariumstraße 2,2026-12-30T00:00:15.000+0100,2026-12-31T23:59:59.000+0100,3886
 R2373-126,2026-11-20T12:02:19Z,2026-12-11T17:30:01Z,56,26,3,"Züge halten in
 Tokiostraße",Züge halten in Tokiostraße,2026-12-11T00:00:11.000+0100,2026-12-11T23:59:59.000+0100,2373
@@ -53,7 +53,7 @@ R2343-125,2026-11-20T12:02:19Z,2026-12-11T17:30:01Z,56,25,3,"Linien 25 und 26
 Betrieb ab Josef-Baumann-Gasse",Linien 25 und 26 Betrieb ab Josef-Baumann-Gasse,2026-12-11T00:00:11.000+0100,2026-12-11T23:59:59.000+0100,2343
 R2378-627,2026-11-20T12:02:19Z,2026-12-02T07:58:08Z,35,26E,3,"Busse halten
 Satzingerweg 41",Busse halten Satzingerweg 41,2026-12-02T00:00:12.000+0100,2026-12-02T23:59:59.000+0100,2378
-R293-474,2026-11-20T12:02:19Z,2026-12-31T02:05:34Z,125,74A,3,"Bauarbeiten
+R293-474,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,126,74A,3,"Bauarbeiten
 Einstieg Leberstraße vor S-Bahn-Gebäude",Bauarbeiten Einstieg Leberstraße vor S-Bahn-Gebäude,2026-12-30T00:00:13.000+0100,2026-12-31T23:59:59.000+0100,293
 R318-437,2026-11-20T12:02:19Z,2026-12-09T19:14:33Z,53,37A,3,"Bauarbeiten
 Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",Bauarbeiten Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A),2026-12-03T00:00:21.000+0100,2026-12-09T23:59:59.000+0100,318
@@ -71,75 +71,75 @@ R500-101,2026-11-20T12:02:19Z,2026-11-30T21:25:44Z,30,1,3,"Bhf. Hütteldorf
 ÖBB-Ersatzbus für <80",Bhf. Hütteldorf ÖBB-Ersatzbus für <80,2026-11-30T05:00:16.000+0100,2026-11-30T23:00:00.000+0100,500
 R81-171,2026-11-20T12:02:19Z,2026-12-06T18:59:41Z,3,71,3,"Fahrtbehinderung
 wegen Polizeieinsatz",Fahrtbehinderung wegen Polizeieinsatz,2026-12-06T19:51:16.000+0100,2026-12-06T20:51:00.000+0100,81
-R13-171,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,4,71,3,"Fahrtbehinderung
-Schadhafter Lkw",Fahrtbehinderung Schadhafter Lkw,2026-12-21T16:34:42.000+0100,2026-12-21T17:34:00.000+0100,13
-R19-171,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,4,71,3,"Fahrtbehinderung
-Schadhafter Lkw",Fahrtbehinderung Schadhafter Lkw,2026-12-21T16:34:42.000+0100,2026-12-21T17:34:00.000+0100,19
-R14-171,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,4,71,3,"Fahrtbehinderung
-Schadhafter Lkw",Fahrtbehinderung Schadhafter Lkw,2026-12-21T16:34:42.000+0100,2026-12-21T17:34:00.000+0100,14
-R15-171,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,4,71,3,"Fahrtbehinderung
-Schadhafter Lkw",Fahrtbehinderung Schadhafter Lkw,2026-12-21T16:34:42.000+0100,2026-12-21T17:34:00.000+0100,15
-R18-171,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,4,71,3,"Fahrtbehinderung
-Schadhafter Lkw",Fahrtbehinderung Schadhafter Lkw,2026-12-21T16:34:42.000+0100,2026-12-21T17:34:00.000+0100,18
-R44-171,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,4,71,3,"Schadhafter Lkw
-Betrieb ab Schwarzenbergplatz",Schadhafter Lkw Betrieb ab Schwarzenbergplatz,2026-12-21T16:35:42.000+0100,2026-12-21T17:34:00.000+0100,44
-R45-171,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,4,71,3,"Schadhafter Lkw
-Betrieb ab Schwarzenbergplatz",Schadhafter Lkw Betrieb ab Schwarzenbergplatz,2026-12-21T16:35:42.000+0100,2026-12-21T17:34:00.000+0100,45
-R46-171,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,4,71,3,"Schadhafter Lkw
-Betrieb ab Schwarzenbergplatz",Schadhafter Lkw Betrieb ab Schwarzenbergplatz,2026-12-21T16:35:42.000+0100,2026-12-21T17:34:00.000+0100,46
-R49-171,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,4,71,3,"Schadhafter Lkw
-Betrieb ab Schwarzenbergplatz",Schadhafter Lkw Betrieb ab Schwarzenbergplatz,2026-12-21T16:35:42.000+0100,2026-12-21T17:34:00.000+0100,49
-R50-171,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,4,71,3,"Schadhafter Lkw
-Betrieb ab Schwarzenbergplatz",Schadhafter Lkw Betrieb ab Schwarzenbergplatz,2026-12-21T16:35:42.000+0100,2026-12-21T17:34:00.000+0100,50
-R51-171,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,4,71,3,"Schadhafter Lkw
-Betrieb ab Schwarzenbergplatz",Schadhafter Lkw Betrieb ab Schwarzenbergplatz,2026-12-21T16:35:42.000+0100,2026-12-21T17:34:00.000+0100,51
-R51-101,2026-11-20T12:02:19Z,2026-12-06T18:59:41Z,2,1,3,"Polizeieinsatz
-Betrieb ab Resselgasse (Karlsplatz >)",Polizeieinsatz Betrieb ab Resselgasse (Karlsplatz >),2026-12-06T19:49:45.000+0100,2026-12-06T20:49:00.000+0100,51
-R46-101,2026-11-20T12:02:19Z,2026-12-06T18:59:41Z,2,1,3,"Polizeieinsatz
-Betrieb ab Resselgasse (Karlsplatz >)",Polizeieinsatz Betrieb ab Resselgasse (Karlsplatz >),2026-12-06T19:49:45.000+0100,2026-12-06T20:49:00.000+0100,46
+R13-171,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,5,71,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:38:26.000+0100,2026-12-31T13:00:00.000+0100,13
+R19-171,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,5,71,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:38:26.000+0100,2026-12-31T13:00:00.000+0100,19
+R14-171,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,5,71,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:38:26.000+0100,2026-12-31T13:00:00.000+0100,14
+R15-171,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,5,71,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:38:26.000+0100,2026-12-31T13:00:00.000+0100,15
+R18-171,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,5,71,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:38:26.000+0100,2026-12-31T13:00:00.000+0100,18
+R44-171,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,5,71,3,"Silvesterlauf
+Betrieb ab Schwarzenbergplatz",Silvesterlauf Betrieb ab Schwarzenbergplatz,2026-12-31T07:38:56.000+0100,2026-12-31T13:00:00.000+0100,44
+R45-171,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,5,71,3,"Silvesterlauf
+Betrieb ab Schwarzenbergplatz",Silvesterlauf Betrieb ab Schwarzenbergplatz,2026-12-31T07:38:56.000+0100,2026-12-31T13:00:00.000+0100,45
+R46-171,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,5,71,3,"Silvesterlauf
+Betrieb ab Schwarzenbergplatz",Silvesterlauf Betrieb ab Schwarzenbergplatz,2026-12-31T07:38:56.000+0100,2026-12-31T13:00:00.000+0100,46
+R49-171,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,5,71,3,"Silvesterlauf
+Betrieb ab Schwarzenbergplatz",Silvesterlauf Betrieb ab Schwarzenbergplatz,2026-12-31T07:38:56.000+0100,2026-12-31T13:00:00.000+0100,49
+R50-171,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,5,71,3,"Silvesterlauf
+Betrieb ab Schwarzenbergplatz",Silvesterlauf Betrieb ab Schwarzenbergplatz,2026-12-31T07:38:56.000+0100,2026-12-31T13:00:00.000+0100,50
+R51-171,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,5,71,3,"Silvesterlauf
+Betrieb ab Schwarzenbergplatz",Silvesterlauf Betrieb ab Schwarzenbergplatz,2026-12-31T07:38:56.000+0100,2026-12-31T13:00:00.000+0100,51
+R51-101,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,3,1,3,"Silvesterlauf
+Betrieb ab Karlsplatz >",Silvesterlauf Betrieb ab Karlsplatz >,2026-12-31T09:55:10.000+0100,2026-12-31T14:00:00.000+0100,51
+R46-101,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,3,1,3,"Silvesterlauf
+Betrieb ab Karlsplatz >",Silvesterlauf Betrieb ab Karlsplatz >,2026-12-31T09:50:09.000+0100,2026-12-31T14:00:00.000+0100,46
 R49-101,2026-11-20T12:02:19Z,2026-12-06T18:59:41Z,2,1,3,"Polizeieinsatz
 Betrieb ab Resselgasse (Karlsplatz >)",Polizeieinsatz Betrieb ab Resselgasse (Karlsplatz >),2026-12-06T19:49:45.000+0100,2026-12-06T20:49:00.000+0100,49
-R50-101,2026-11-20T12:02:19Z,2026-12-06T18:59:41Z,2,1,3,"Polizeieinsatz
-Betrieb ab Resselgasse (Karlsplatz >)",Polizeieinsatz Betrieb ab Resselgasse (Karlsplatz >),2026-12-06T19:49:45.000+0100,2026-12-06T20:49:00.000+0100,50
-R14-101,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,3,1,3,"Schadhafter Lkw
-Betrieb ab Julius Raab Platz",Schadhafter Lkw Betrieb ab Julius Raab Platz,2026-12-21T16:33:12.000+0100,2026-12-21T17:32:00.000+0100,14
-R22-101,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,3,1,3,"Schadhafter Lkw
-Betrieb ab Julius Raab Platz",Schadhafter Lkw Betrieb ab Julius Raab Platz,2026-12-21T16:33:12.000+0100,2026-12-21T17:32:00.000+0100,22
-R20-101,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,3,1,3,"Schadhafter Lkw
-Betrieb ab Julius Raab Platz",Schadhafter Lkw Betrieb ab Julius Raab Platz,2026-12-21T16:33:12.000+0100,2026-12-21T17:32:00.000+0100,20
-R19-101,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,3,1,3,"Schadhafter Lkw
-Betrieb ab Julius Raab Platz",Schadhafter Lkw Betrieb ab Julius Raab Platz,2026-12-21T16:33:12.000+0100,2026-12-21T17:32:00.000+0100,19
-R18-101,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,3,1,3,"Schadhafter Lkw
-Betrieb ab Julius Raab Platz",Schadhafter Lkw Betrieb ab Julius Raab Platz,2026-12-21T16:33:12.000+0100,2026-12-21T17:32:00.000+0100,18
-R15-101,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,3,1,3,"Schadhafter Lkw
-Betrieb ab Julius Raab Platz",Schadhafter Lkw Betrieb ab Julius Raab Platz,2026-12-21T16:33:12.000+0100,2026-12-21T17:32:00.000+0100,15
-R13-101,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,3,1,3,"Schadhafter Lkw
-Betrieb ab Julius Raab Platz",Schadhafter Lkw Betrieb ab Julius Raab Platz,2026-12-21T16:33:12.000+0100,2026-12-21T17:32:00.000+0100,13
-R50-136,2026-11-20T12:02:19Z,2026-12-06T18:59:41Z,2,D,3,"Polizeieinsatz
-Betrieb ab Schwarzenbergplatz",Polizeieinsatz Betrieb ab Schwarzenbergplatz,2026-12-06T19:51:16.000+0100,2026-12-06T20:50:00.000+0100,50
-R51-136,2026-11-20T12:02:19Z,2026-12-06T18:59:41Z,2,D,3,"Polizeieinsatz
-Betrieb ab Schwarzenbergplatz",Polizeieinsatz Betrieb ab Schwarzenbergplatz,2026-12-06T19:51:16.000+0100,2026-12-06T20:50:00.000+0100,51
-R46-136,2026-11-20T12:02:19Z,2026-12-06T18:59:41Z,2,D,3,"Polizeieinsatz
-Betrieb ab Schwarzenbergplatz",Polizeieinsatz Betrieb ab Schwarzenbergplatz,2026-12-06T19:51:16.000+0100,2026-12-06T20:50:00.000+0100,46
-R49-136,2026-11-20T12:02:19Z,2026-12-06T18:59:41Z,2,D,3,"Polizeieinsatz
-Betrieb ab Schwarzenbergplatz",Polizeieinsatz Betrieb ab Schwarzenbergplatz,2026-12-06T19:51:16.000+0100,2026-12-06T20:50:00.000+0100,49
-R14-136,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,3,D,3,"Schadhafter Lkw
-Betrieb ab Börse",Schadhafter Lkw Betrieb ab Börse,2026-12-21T16:34:12.000+0100,2026-12-21T17:32:00.000+0100,14
-R13-136,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,3,D,3,"Schadhafter Lkw
-Betrieb ab Börse",Schadhafter Lkw Betrieb ab Börse,2026-12-21T16:34:12.000+0100,2026-12-21T17:32:00.000+0100,13
-R18-136,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,3,D,3,"Schadhafter Lkw
-Betrieb ab Börse",Schadhafter Lkw Betrieb ab Börse,2026-12-21T16:34:12.000+0100,2026-12-21T17:32:00.000+0100,18
-R15-136,2026-11-20T12:02:19Z,2026-12-21T16:18:18Z,3,D,3,"Schadhafter Lkw
-Betrieb ab Börse",Schadhafter Lkw Betrieb ab Börse,2026-12-21T16:34:12.000+0100,2026-12-21T17:32:00.000+0100,15
-R49-102,2026-11-20T12:02:19Z,2026-12-05T13:17:35Z,4,2,3,"Demonstration
-Züge halten gegenüber bei Linie 1 Richtung Prater",Demonstration Züge halten gegenüber bei Linie 1 Richtung Prater,2026-12-05T12:21:09.000+0100,2026-12-05T17:00:00.000+0100,49
-R15-102,2026-11-20T12:02:19Z,2026-12-05T13:17:35Z,2,2,3,"Demonstration
-Züge halten vor Parlament",Demonstration Züge halten vor Parlament,2026-12-05T12:20:09.000+0100,2026-12-05T17:00:00.000+0100,15
-S16,2026-11-20T12:02:19Z,2026-12-31T02:05:34Z,124,,3,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T13:56:00.000+0200,2026-12-31T13:56:00.000+0100,16
-S48,2026-11-20T12:02:19Z,2026-12-31T02:05:34Z,124,,3,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T13:59:00.000+0200,2026-12-31T13:59:00.000+0100,48
-S2108,2026-11-20T12:02:19Z,2026-12-31T02:05:34Z,124,,3,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T14:07:00.000+0200,2026-12-31T14:07:00.000+0100,2108
-S2131,2026-11-20T12:02:19Z,2026-12-31T02:05:34Z,124,,3,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T14:07:00.000+0200,2026-12-31T14:07:00.000+0100,2131
-S4644,2026-11-20T12:02:19Z,2026-12-31T02:05:34Z,124,,3,Sperre Bahnsteig Richtung Floridsdorf,Sperre Bahnsteig Richtung Floridsdorf,2026-09-14T04:00:00.000+0200,2026-12-31T23:59:00.000+0100,4644
+R50-101,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,3,1,3,"Silvesterlauf
+Betrieb ab Karlsplatz >",Silvesterlauf Betrieb ab Karlsplatz >,2026-12-31T09:55:10.000+0100,2026-12-31T14:00:00.000+0100,50
+R14-101,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,4,1,3,"Silvesterlauf
+Betrieb ab Hintere Zollamtsstraße",Silvesterlauf Betrieb ab Hintere Zollamtsstraße,2026-12-31T09:54:10.000+0100,2026-12-31T10:53:00.000+0100,14
+R22-101,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,4,1,3,"Silvesterlauf
+Betrieb ab Hintere Zollamtsstraße",Silvesterlauf Betrieb ab Hintere Zollamtsstraße,2026-12-31T10:02:41.000+0100,2026-12-31T14:00:00.000+0100,22
+R20-101,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,4,1,3,"Silvesterlauf
+Betrieb ab Hintere Zollamtsstraße",Silvesterlauf Betrieb ab Hintere Zollamtsstraße,2026-12-31T10:02:41.000+0100,2026-12-31T14:00:00.000+0100,20
+R19-101,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,4,1,3,"Silvesterlauf
+Betrieb ab Hintere Zollamtsstraße",Silvesterlauf Betrieb ab Hintere Zollamtsstraße,2026-12-31T09:58:40.000+0100,2026-12-31T14:00:00.000+0100,19
+R18-101,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,4,1,3,"Silvesterlauf
+Betrieb ab Hintere Zollamtsstraße",Silvesterlauf Betrieb ab Hintere Zollamtsstraße,2026-12-31T09:58:40.000+0100,2026-12-31T14:00:00.000+0100,18
+R15-101,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,4,1,3,"Silvesterlauf
+Betrieb ab Hintere Zollamtsstraße",Silvesterlauf Betrieb ab Hintere Zollamtsstraße,2026-12-31T09:54:10.000+0100,2026-12-31T10:53:00.000+0100,15
+R13-101,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,4,1,3,"Silvesterlauf
+Betrieb ab Hintere Zollamtsstraße",Silvesterlauf Betrieb ab Hintere Zollamtsstraße,2026-12-31T09:54:10.000+0100,2026-12-31T10:53:00.000+0100,13
+R50-136,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,3,D,3,"Silvesterlauf
+Betrieb ab Schwarzenbergplatz",Silvesterlauf Betrieb ab Schwarzenbergplatz,2026-12-31T09:46:09.000+0100,2026-12-31T10:45:00.000+0100,50
+R51-136,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,3,D,3,"Silvesterlauf
+Betrieb ab Schwarzenbergplatz",Silvesterlauf Betrieb ab Schwarzenbergplatz,2026-12-31T09:46:09.000+0100,2026-12-31T10:45:00.000+0100,51
+R46-136,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,3,D,3,"Silvesterlauf
+Betrieb ab Schwarzenbergplatz",Silvesterlauf Betrieb ab Schwarzenbergplatz,2026-12-31T09:44:39.000+0100,2026-12-31T14:00:00.000+0100,46
+R49-136,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,3,D,3,"Silvesterlauf
+Betrieb ab Schwarzenbergplatz",Silvesterlauf Betrieb ab Schwarzenbergplatz,2026-12-31T09:44:39.000+0100,2026-12-31T14:00:00.000+0100,49
+R14-136,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,4,D,3,"Silversterlauf
+Betrieb ab Börse",Silversterlauf Betrieb ab Börse,2026-12-31T09:40:38.000+0100,2026-12-31T14:30:00.000+0100,14
+R13-136,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,4,D,3,"Silversterlauf
+Betrieb ab Börse",Silversterlauf Betrieb ab Börse,2026-12-31T09:40:38.000+0100,2026-12-31T14:30:00.000+0100,13
+R18-136,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,4,D,3,"Silversterlauf
+Betrieb ab Börse",Silversterlauf Betrieb ab Börse,2026-12-31T09:40:38.000+0100,2026-12-31T14:30:00.000+0100,18
+R15-136,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,4,D,3,"Silversterlauf
+Betrieb ab Börse",Silversterlauf Betrieb ab Börse,2026-12-31T09:40:38.000+0100,2026-12-31T14:30:00.000+0100,15
+R49-102,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,5,2,3,"Silvesterlauf
+Betrieb ab Heinestraße",Silvesterlauf Betrieb ab Heinestraße,2026-12-31T09:52:09.000+0100,2026-12-31T14:00:00.000+0100,49
+R15-102,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,3,2,3,"Züge halten bei
+Linien 46 und 49",Züge halten bei Linien 46 und 49,2026-12-31T09:43:39.000+0100,2026-12-31T14:00:00.000+0100,15
+S16,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,125,,3,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T13:56:00.000+0200,2026-12-31T13:56:00.000+0100,16
+S48,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,125,,3,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T13:59:00.000+0200,2026-12-31T13:59:00.000+0100,48
+S2108,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,125,,3,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T14:07:00.000+0200,2026-12-31T14:07:00.000+0100,2108
+S2131,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,125,,3,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.,2026-07-13T14:07:00.000+0200,2026-12-31T14:07:00.000+0100,2131
+S4644,2026-11-20T12:02:19Z,2026-12-31T09:21:30Z,125,,3,Sperre Bahnsteig Richtung Floridsdorf,Sperre Bahnsteig Richtung Floridsdorf,2026-09-14T04:00:00.000+0200,2026-12-31T23:59:00.000+0100,4644
 ftazS_18,2026-11-20T19:16:10Z,2026-11-23T02:44:03Z,10,U3,1,Erdberg,U3 Mittelbahnsteig - Ausgang Franzosengraben,2026-12-16T01:15:00.000+0100,2026-12-16T05:15:00.000+0100,4900|4917
 ftazS_736,2026-11-20T19:16:10Z,2026-12-21T00:54:45Z,20,U3,1,Gasometer,U3 Bahnsteig Richtung Ottakring - Ausgang Gasometer/Modecenterstraße,2027-01-13T01:15:00.000+0100,2027-01-13T05:15:00.000+0100,4941
 ftazS_1017627,2026-11-20T19:16:10Z,2026-12-17T13:36:26Z,3,WLB|18|62|1,1,Kliebergasse,"1 Bahnsteig Richtung Prater Hauptallee, 18 Bahnsteig Richtung Schlachthausgasse, 62 und Badner Bahn Bahnsteig Richtung Oper, Karlsplatz - Ausgang Landgutgasse",2027-01-26T20:45:00.000+0100,2027-01-27T00:45:00.000+0100,1715|849|831|831
@@ -3075,10 +3075,10 @@ I20261126-0051,2026-11-26T12:25:05Z,2026-11-26T12:25:05Z,1,U4,2,U4: Verspätunge
 I20261126-0037-F01,2026-11-26T12:25:05Z,2026-11-26T12:25:05Z,1,44,2,44: Verkehrsunfall,Linie 44: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.,2026-11-26T10:13:00.000+0100,,
 R45-125,2026-11-26T12:25:05Z,2026-11-26T12:25:05Z,1,25,3,"Witterung
 Züge halten Wipplingerstraße",Witterung Züge halten Wipplingerstraße,2026-11-26T08:02:16.000+0100,2026-11-26T15:01:00.000+0100,45
-R45-101,2026-11-26T12:25:05Z,2026-12-06T18:59:41Z,2,1,3,"Polizeieinsatz
-Umleitung bis Resselgasse über Stubenring",Polizeieinsatz Umleitung bis Resselgasse über Stubenring,2026-12-06T19:49:15.000+0100,2026-12-06T20:48:00.000+0100,45
-R45-136,2026-11-26T12:25:05Z,2026-12-06T18:59:41Z,2,D,3,"Polizeieinsatz
-Umleitung bis Schwarzenbergplatz über Kai",Polizeieinsatz Umleitung bis Schwarzenbergplatz über Kai,2026-12-06T19:50:46.000+0100,2026-12-06T20:49:00.000+0100,45
+R45-101,2026-11-26T12:25:05Z,2026-12-31T09:21:30Z,3,1,3,"Silvesterlauf
+Betrieb ab Karlsplatz >",Silvesterlauf Betrieb ab Karlsplatz >,2026-12-31T09:50:09.000+0100,2026-12-31T14:00:00.000+0100,45
+R45-136,2026-11-26T12:25:05Z,2026-12-31T09:21:30Z,3,D,3,"Silvesterlauf
+Betrieb ab Schwarzenbergplatz",Silvesterlauf Betrieb ab Schwarzenbergplatz,2026-12-31T09:44:39.000+0100,2026-12-31T14:00:00.000+0100,45
 R2058-469,2026-11-26T12:25:05Z,2026-11-26T12:25:05Z,1,69A,3,"Witterung
 Betrieb ab Rohrhofergasse",Witterung Betrieb ab Rohrhofergasse,2026-11-26T08:35:21.000+0100,2026-11-26T15:34:00.000+0100,2058
 R1660-462,2026-11-26T12:25:05Z,2026-11-26T12:25:05Z,1,62A,3,"Witterung
@@ -3534,8 +3534,8 @@ R247-102,2026-11-28T12:39:11Z,2026-11-28T12:39:11Z,1,2,3,"Fahrtbehinderung
 Falschparker",Fahrtbehinderung Falschparker,2026-11-28T12:42:09.000+0100,2026-11-28T13:41:00.000+0100,247
 R251-102,2026-11-28T12:39:11Z,2026-11-28T12:39:11Z,1,2,3,"Fahrtbehinderung
 Falschparker",Fahrtbehinderung Falschparker,2026-11-28T12:42:09.000+0100,2026-11-28T13:41:00.000+0100,251
-R50-102,2026-11-28T12:39:11Z,2026-12-05T13:17:35Z,2,2,3,"Demonstration
-Betrieb ab Schwedenplatz >",Demonstration Betrieb ab Schwedenplatz >,2026-12-05T12:21:39.000+0100,2026-12-05T17:00:00.000+0100,50
+R50-102,2026-11-28T12:39:11Z,2026-12-31T09:21:30Z,3,2,3,"Silvesterlauf
+Betrieb ab Heinestraße",Silvesterlauf Betrieb ab Heinestraße,2026-12-31T09:52:09.000+0100,2026-12-31T14:00:00.000+0100,50
 R303-162,2026-11-28T12:39:11Z,2026-11-28T12:39:11Z,1,62,3,"Fahrtbehinderung
 Fremder Verkehrsunfall",Fahrtbehinderung Fremder Verkehrsunfall,2026-11-28T12:55:08.000+0100,2026-11-28T14:14:00.000+0100,303
 R1720-162,2026-11-28T12:39:11Z,2026-11-28T12:39:11Z,1,62,3,"Fahrtbehinderung
@@ -3619,16 +3619,16 @@ I20261129-0014-F01,2026-11-29T09:26:59Z,2026-11-29T09:26:59Z,1,D,2,D: Feuerwehre
 I20261129-0015,2026-11-29T09:26:59Z,2026-11-29T09:26:59Z,1,U4,2,U4: Schadhaftes Fahrzeug,Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.,2026-11-29T10:05:00.000+0100,,
 I20261129-0013,2026-11-29T09:26:59Z,2026-11-29T09:26:59Z,1,U3,2,U3: Schadhaftes Fahrzeug,Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.,2026-11-29T09:56:00.000+0100,,
 I20261129-0016,2026-11-29T09:26:59Z,2026-11-29T09:26:59Z,1,50A,2,50A: Falschparker,Linie 50A: Fahrtbehinderung in Richtung Bahnhof Hütteldorf S U. Voraussichtliche Dauer: 10:40 Uhr. Grund: Falschparker im Bereich Wolfgang-Pauli-Gasse.,2026-11-29T10:20:00.000+0100,,
-R81-136,2026-11-29T09:26:59Z,2026-11-29T09:26:59Z,1,D,3,"Fahrtbehinderung
-wegen Feuerwehreinsatz",Fahrtbehinderung wegen Feuerwehreinsatz,2026-11-29T10:05:06.000+0100,2026-11-29T11:04:00.000+0100,81
+R81-136,2026-11-29T09:26:59Z,2026-12-31T09:21:30Z,2,D,3,"Silversterlauf
+Betrieb ab Börse",Silversterlauf Betrieb ab Börse,2026-12-31T09:40:38.000+0100,2026-12-31T14:30:00.000+0100,81
 R121-136,2026-11-29T09:26:59Z,2026-12-16T07:42:49Z,2,D,3,"Fahrtbehinderung
 wegen Rettungseinsatz",Fahrtbehinderung wegen Rettungseinsatz,2026-12-16T08:41:38.000+0100,2026-12-16T09:40:00.000+0100,121
 R120-136,2026-11-29T09:26:59Z,2026-12-16T07:42:49Z,2,D,3,"Fahrtbehinderung
 wegen Rettungseinsatz",Fahrtbehinderung wegen Rettungseinsatz,2026-12-16T08:41:38.000+0100,2026-12-16T09:40:00.000+0100,120
 R119-136,2026-11-29T09:26:59Z,2026-11-29T09:26:59Z,1,D,3,"Fahrtbehinderung
 wegen Feuerwehreinsatz",Fahrtbehinderung wegen Feuerwehreinsatz,2026-11-29T10:09:36.000+0100,2026-11-29T11:09:00.000+0100,119
-R19-136,2026-11-29T09:26:59Z,2026-11-29T09:26:59Z,1,D,3,"Fahrtbehinderung
-wegen Feuerwehreinsatz",Fahrtbehinderung wegen Feuerwehreinsatz,2026-11-29T10:09:36.000+0100,2026-11-29T11:09:00.000+0100,19
+R19-136,2026-11-29T09:26:59Z,2026-12-31T09:21:30Z,2,D,3,"Züge halten
+gegenüber bei Schottenring 15",Züge halten gegenüber bei Schottenring 15,2026-12-31T09:40:08.000+0100,2026-12-31T14:00:00.000+0100,19
 R117-136,2026-11-29T09:26:59Z,2026-11-29T09:26:59Z,1,D,3,"Fahrtbehinderung
 wegen Feuerwehreinsatz",Fahrtbehinderung wegen Feuerwehreinsatz,2026-11-29T10:09:36.000+0100,2026-11-29T11:09:00.000+0100,117
 R116-136,2026-11-29T09:26:59Z,2026-11-29T09:26:59Z,1,D,3,"Fahrtbehinderung
@@ -3637,8 +3637,8 @@ R115-136,2026-11-29T09:26:59Z,2026-11-29T09:26:59Z,1,D,3,"Fahrtbehinderung
 wegen Feuerwehreinsatz",Fahrtbehinderung wegen Feuerwehreinsatz,2026-11-29T10:09:36.000+0100,2026-11-29T11:09:00.000+0100,115
 R118-136,2026-11-29T09:26:59Z,2026-11-29T09:26:59Z,1,D,3,"Fahrtbehinderung
 wegen Feuerwehreinsatz",Fahrtbehinderung wegen Feuerwehreinsatz,2026-11-29T10:09:36.000+0100,2026-11-29T11:09:00.000+0100,118
-R17-136,2026-11-29T09:26:59Z,2026-12-21T16:18:18Z,2,D,3,"Schadhafter Lkw
-Betrieb ab Börse",Schadhafter Lkw Betrieb ab Börse,2026-12-21T16:34:12.000+0100,2026-12-21T17:32:00.000+0100,17
+R17-136,2026-11-29T09:26:59Z,2026-12-31T09:21:30Z,3,D,3,"Silversterlauf
+Betrieb ab Börse",Silversterlauf Betrieb ab Börse,2026-12-31T09:40:38.000+0100,2026-12-31T14:30:00.000+0100,17
 R123-136,2026-11-29T09:26:59Z,2026-12-16T07:42:49Z,2,D,3,"Fahrtbehinderung
 wegen Rettungseinsatz",Fahrtbehinderung wegen Rettungseinsatz,2026-12-16T08:41:38.000+0100,2026-12-16T09:40:00.000+0100,123
 ftazS_1017122,2026-11-29T18:05:50Z,2026-12-17T22:29:34Z,2,U1,1,Leopoldau,U1 Mittelbahnsteig - Zwischengeschoss,2026-12-17T20:45:00.000+0100,2026-12-18T00:45:00.000+0100,4185|4190
@@ -3746,10 +3746,10 @@ R2378-626,2026-12-03T09:55:56Z,2026-12-11T17:30:01Z,21,26E,3,"Busse halten
 Satzingerweg 41",Busse halten Satzingerweg 41,2026-12-11T00:00:11.000+0100,2026-12-11T23:59:59.000+0100,2378
 R2380-626,2026-12-03T09:55:56Z,2026-12-11T17:30:01Z,21,26E,3,"Busse halten
 Hoßplatz 11",Busse halten Hoßplatz 11,2026-12-11T00:00:11.000+0100,2026-12-11T23:59:59.000+0100,2380
-R2915-402,2026-12-03T09:55:56Z,2026-12-12T08:56:10Z,3,2A,3,"Einkaufssamstag
-Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:40:37.000+0100,2026-12-12T19:30:00.000+0100,2915
-R2922-402,2026-12-03T09:55:56Z,2026-12-12T08:56:10Z,3,2A,3,"Einkaufssamstag
-Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:40:37.000+0100,2026-12-12T19:30:00.000+0100,2922
+R2915-402,2026-12-03T09:55:56Z,2026-12-31T09:21:30Z,4,2A,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:36:29.000+0100,2026-12-31T20:00:00.000+0100,2915
+R2922-402,2026-12-03T09:55:56Z,2026-12-31T09:21:30Z,4,2A,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:36:29.000+0100,2026-12-31T20:00:00.000+0100,2922
 R2391-405,2026-12-03T09:55:56Z,2026-12-03T09:55:56Z,1,5A,3,"Fahrtbehinderung
 wegen Feuerwehreinsatz",Fahrtbehinderung wegen Feuerwehreinsatz,2026-12-03T10:14:41.000+0100,2026-12-03T11:14:00.000+0100,2391
 R1046-426,2026-12-03T09:55:56Z,2026-12-03T09:55:56Z,1,26A,3,"Fahrtbehinderung
@@ -3818,58 +3818,58 @@ R2920-401,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,1A,3,"Weihnachtseinkauf-Sa
 Kein Betrieb",Weihnachtseinkauf-Samstag Kein Betrieb,2026-12-05T06:36:47.000+0100,2026-12-05T21:30:00.000+0100,2920
 R2947-401,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,1A,3,"Weihnachtseinkauf-Samstag
 Kein Betrieb",Weihnachtseinkauf-Samstag Kein Betrieb,2026-12-05T06:36:47.000+0100,2026-12-05T21:30:00.000+0100,2947
-R2915-401,2026-12-05T13:17:35Z,2026-12-12T08:56:10Z,2,1A,3,"Einkaufssamstag
-Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:40:07.000+0100,2026-12-12T19:30:00.000+0100,2915
-R2904-401,2026-12-05T13:17:35Z,2026-12-12T08:56:10Z,2,1A,3,"Einkaufssamstag
-Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:40:07.000+0100,2026-12-12T19:30:00.000+0100,2904
+R2915-401,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,3,1A,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:35:29.000+0100,2026-12-31T20:00:00.000+0100,2915
+R2904-401,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,3,1A,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:35:29.000+0100,2026-12-31T20:00:00.000+0100,2904
 R2922-401,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,1A,3,"Weihnachtseinkauf-Samstag
 Kein Betrieb",Weihnachtseinkauf-Samstag Kein Betrieb,2026-12-05T06:36:47.000+0100,2026-12-05T21:30:00.000+0100,2922
 R2940-401,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,1A,3,"Weihnachtseinkauf-Samstag
 Kein Betrieb",Weihnachtseinkauf-Samstag Kein Betrieb,2026-12-05T06:36:47.000+0100,2026-12-05T21:30:00.000+0100,2940
-R2920-403,2026-12-05T13:17:35Z,2026-12-12T08:56:10Z,2,3A,3,"Einkaufssamstag
-Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:41:07.000+0100,2026-12-12T10:40:00.000+0100,2920
-R2904-403,2026-12-05T13:17:35Z,2026-12-12T08:56:10Z,2,3A,3,"Einkaufssamstag
-Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:41:07.000+0100,2026-12-12T10:40:00.000+0100,2904
-R2915-403,2026-12-05T13:17:35Z,2026-12-12T08:56:10Z,2,3A,3,"Einkaufssamstag
-Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:41:07.000+0100,2026-12-12T10:40:00.000+0100,2915
-R2922-403,2026-12-05T13:17:35Z,2026-12-12T08:56:10Z,2,3A,3,"Einkaufssamstag
-Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:41:07.000+0100,2026-12-12T10:40:00.000+0100,2922
-R2940-403,2026-12-05T13:17:35Z,2026-12-12T08:56:10Z,2,3A,3,"Einkaufssamstag
-Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:41:07.000+0100,2026-12-12T10:40:00.000+0100,2940
-R2947-403,2026-12-05T13:17:35Z,2026-12-12T08:56:10Z,2,3A,3,"Einkaufssamstag
-Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:41:07.000+0100,2026-12-12T10:40:00.000+0100,2947
-R2910-401,2026-12-05T13:17:35Z,2026-12-12T08:56:10Z,2,1A,3,"Einkaufssamstag
-Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:40:07.000+0100,2026-12-12T19:30:00.000+0100,2910
-R2388-402,2026-12-05T13:17:35Z,2026-12-12T08:56:10Z,2,2A,3,"Einkaufssamstag
-Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:40:38.000+0100,2026-12-12T19:30:00.000+0100,2388
+R2920-403,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,3,3A,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:36:59.000+0100,2026-12-31T20:00:00.000+0100,2920
+R2904-403,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,3,3A,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:36:59.000+0100,2026-12-31T20:00:00.000+0100,2904
+R2915-403,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,3,3A,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:36:59.000+0100,2026-12-31T20:00:00.000+0100,2915
+R2922-403,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,3,3A,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:36:59.000+0100,2026-12-31T20:00:00.000+0100,2922
+R2940-403,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,3,3A,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:36:59.000+0100,2026-12-31T20:00:00.000+0100,2940
+R2947-403,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,3,3A,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:36:59.000+0100,2026-12-31T20:00:00.000+0100,2947
+R2910-401,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,3,1A,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:35:29.000+0100,2026-12-31T20:00:00.000+0100,2910
+R2388-402,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,3,2A,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:36:28.000+0100,2026-12-31T20:00:00.000+0100,2388
 R253-474,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,74A,3,"Fahrtbehinderung
 wegen Ampelstörung",Fahrtbehinderung wegen Ampelstörung,2026-12-05T11:51:07.000+0100,2026-12-05T14:56:00.000+0100,253
-R12-102,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,2,3,"Demonstration
-Betrieb ab Parlament, Volkstheater >","Demonstration Betrieb ab Parlament, Volkstheater >",2026-12-05T12:19:39.000+0100,2026-12-05T17:00:00.000+0100,12
-R10-102,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,2,3,"Demonstration
-Betrieb ab Parlament, Volkstheater >","Demonstration Betrieb ab Parlament, Volkstheater >",2026-12-05T12:19:39.000+0100,2026-12-05T17:00:00.000+0100,10
-R9-102,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,2,3,"Demonstration
-Betrieb ab Parlament, Volkstheater >","Demonstration Betrieb ab Parlament, Volkstheater >",2026-12-05T12:19:39.000+0100,2026-12-05T17:00:00.000+0100,9
-R22-102,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,2,3,"Demonstration
-Betrieb ab Parlament, Volkstheater >","Demonstration Betrieb ab Parlament, Volkstheater >",2026-12-05T12:19:39.000+0100,2026-12-05T17:00:00.000+0100,22
-R14-102,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,2,3,"Demonstration
-Betrieb ab Parlament, Volkstheater >","Demonstration Betrieb ab Parlament, Volkstheater >",2026-12-05T12:19:39.000+0100,2026-12-05T17:00:00.000+0100,14
-R13-102,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,2,3,"Demonstration
-Betrieb ab Parlament, Volkstheater >","Demonstration Betrieb ab Parlament, Volkstheater >",2026-12-05T12:19:39.000+0100,2026-12-05T17:00:00.000+0100,13
-R11-102,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,2,3,"Demonstration
-Betrieb ab Parlament, Volkstheater >","Demonstration Betrieb ab Parlament, Volkstheater >",2026-12-05T12:19:39.000+0100,2026-12-05T17:00:00.000+0100,11
-R54-102,2026-12-05T13:17:35Z,2026-12-19T17:26:24Z,2,2,3,"Fahrtbehinderung
-Verkehrsunfall",Fahrtbehinderung Verkehrsunfall,2026-12-19T18:01:59.000+0100,2026-12-19T19:01:00.000+0100,54
-R55-102,2026-12-05T13:17:35Z,2026-12-19T17:26:24Z,2,2,3,"Fahrtbehinderung
-Verkehrsunfall",Fahrtbehinderung Verkehrsunfall,2026-12-19T18:01:59.000+0100,2026-12-19T19:01:00.000+0100,55
-R52-102,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,2,3,"Demonstration
-Betrieb ab Schwedenplatz >",Demonstration Betrieb ab Schwedenplatz >,2026-12-05T12:21:39.000+0100,2026-12-05T17:00:00.000+0100,52
-R51-102,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,2,3,"Demonstration
-Betrieb ab Schwedenplatz >",Demonstration Betrieb ab Schwedenplatz >,2026-12-05T12:21:39.000+0100,2026-12-05T17:00:00.000+0100,51
-R53-102,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,2,3,"Demonstration
-Betrieb ab Schwedenplatz >",Demonstration Betrieb ab Schwedenplatz >,2026-12-05T12:21:39.000+0100,2026-12-05T17:00:00.000+0100,53
-R134-102,2026-12-05T13:17:35Z,2026-12-19T17:26:24Z,2,2,3,"Fahrtbehinderung
-Verkehrsunfall",Fahrtbehinderung Verkehrsunfall,2026-12-19T18:01:59.000+0100,2026-12-19T19:01:00.000+0100,134
+R12-102,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,2,2,3,"Silvesterlauf
+Betrieb ab Parlament, Volkstheater >","Silvesterlauf Betrieb ab Parlament, Volkstheater >",2026-12-31T09:42:09.000+0100,2026-12-31T14:30:00.000+0100,12
+R10-102,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,2,2,3,"Silvesterlauf
+Betrieb ab Parlament, Volkstheater >","Silvesterlauf Betrieb ab Parlament, Volkstheater >",2026-12-31T09:42:09.000+0100,2026-12-31T14:30:00.000+0100,10
+R9-102,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,2,2,3,"Silvesterlauf
+Betrieb ab Parlament, Volkstheater >","Silvesterlauf Betrieb ab Parlament, Volkstheater >",2026-12-31T09:42:09.000+0100,2026-12-31T14:30:00.000+0100,9
+R22-102,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,2,2,3,"Silvesterlauf
+Betrieb ab Parlament, Volkstheater >","Silvesterlauf Betrieb ab Parlament, Volkstheater >",2026-12-31T09:42:09.000+0100,2026-12-31T14:30:00.000+0100,22
+R14-102,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,2,2,3,"Silvesterlauf
+Betrieb ab Parlament, Volkstheater >","Silvesterlauf Betrieb ab Parlament, Volkstheater >",2026-12-31T09:42:39.000+0100,2026-12-31T14:00:00.000+0100,14
+R13-102,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,2,2,3,"Silvesterlauf
+Betrieb ab Parlament, Volkstheater >","Silvesterlauf Betrieb ab Parlament, Volkstheater >",2026-12-31T09:42:09.000+0100,2026-12-31T14:30:00.000+0100,13
+R11-102,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,2,2,3,"Silvesterlauf
+Betrieb ab Parlament, Volkstheater >","Silvesterlauf Betrieb ab Parlament, Volkstheater >",2026-12-31T09:42:09.000+0100,2026-12-31T14:30:00.000+0100,11
+R54-102,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,3,2,3,"Silvesterlauf
+Betrieb ab Heinestraße",Silvesterlauf Betrieb ab Heinestraße,2026-12-31T09:52:09.000+0100,2026-12-31T14:00:00.000+0100,54
+R55-102,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,3,2,3,"Silvesterlauf
+Betrieb ab Heinestraße",Silvesterlauf Betrieb ab Heinestraße,2026-12-31T09:52:09.000+0100,2026-12-31T14:00:00.000+0100,55
+R52-102,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,2,2,3,"Silvesterlauf
+Betrieb ab Heinestraße",Silvesterlauf Betrieb ab Heinestraße,2026-12-31T09:52:09.000+0100,2026-12-31T14:00:00.000+0100,52
+R51-102,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,2,2,3,"Silvesterlauf
+Betrieb ab Heinestraße",Silvesterlauf Betrieb ab Heinestraße,2026-12-31T09:52:09.000+0100,2026-12-31T14:00:00.000+0100,51
+R53-102,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,2,2,3,"Silvesterlauf
+Betrieb ab Heinestraße",Silvesterlauf Betrieb ab Heinestraße,2026-12-31T09:52:09.000+0100,2026-12-31T14:00:00.000+0100,53
+R134-102,2026-12-05T13:17:35Z,2026-12-31T09:21:30Z,3,2,3,"Silvesterlauf
+Betrieb ab Heinestraße",Silvesterlauf Betrieb ab Heinestraße,2026-12-31T09:52:09.000+0100,2026-12-31T14:00:00.000+0100,134
 R296-474,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,74A,3,"Fahrtbehinderung
 wegen Ampelstörung",Fahrtbehinderung wegen Ampelstörung,2026-12-05T13:56:49.000+0100,2026-12-05T14:56:00.000+0100,296
 R268-474,2026-12-05T13:17:35Z,2026-12-05T13:17:35Z,1,74A,3,"Fahrtbehinderung
@@ -3913,8 +3913,8 @@ R2422-118,2026-12-06T10:54:06Z,2026-12-06T10:54:06Z,1,18,3,"LCC - Lauf
 Betrieb ab Schlachthausgasse U",LCC - Lauf Betrieb ab Schlachthausgasse U,2026-12-06T10:10:48.000+0100,2026-12-06T12:15:00.000+0100,2422
 R3608-118,2026-12-06T10:54:06Z,2026-12-06T10:54:06Z,1,18,3,"LCC - Lauf
 Betrieb ab Schlachthausgasse U",LCC - Lauf Betrieb ab Schlachthausgasse U,2026-12-06T10:10:49.000+0100,2026-12-06T12:15:00.000+0100,3608
-R3605-118,2026-12-06T10:54:06Z,2026-12-06T10:54:06Z,1,18,3,"LCC - Lauf
-Betrieb ab Schlachthausgasse U",LCC - Lauf Betrieb ab Schlachthausgasse U,2026-12-06T10:10:49.000+0100,2026-12-06T12:15:00.000+0100,3605
+R3605-118,2026-12-06T10:54:06Z,2026-12-31T09:21:30Z,2,18,3,"Züge halten 
+gegenüber",Züge halten  gegenüber,2026-12-31T09:51:13.000+0100,2026-12-31T10:50:00.000+0100,3605
 R3606-118,2026-12-06T10:54:06Z,2026-12-06T10:54:06Z,1,18,3,"LCC - Lauf
 Betrieb ab Schlachthausgasse U",LCC - Lauf Betrieb ab Schlachthausgasse U,2026-12-06T10:10:49.000+0100,2026-12-06T12:15:00.000+0100,3606
 R3607-118,2026-12-06T10:54:06Z,2026-12-06T10:54:06Z,1,18,3,"LCC - Lauf
@@ -3937,16 +3937,16 @@ I20261206-0019-F02,2026-12-06T18:59:41Z,2026-12-06T18:59:41Z,1,D,2,D: Polizeiein
 I20261206-0019-F03,2026-12-06T18:59:41Z,2026-12-06T18:59:41Z,1,71,2,71: Polizeieinsatz,Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.,2026-12-06T19:46:00.000+0100,,47
 I20261206-0019,2026-12-06T18:59:41Z,2026-12-06T18:59:41Z,1,1|D|71,2,"1, D, 71: Polizeieinsatz","Linie 1: Umleitung in Richtung Stefan-Fadinger-Platz Wende über Börse und Umleitung bis Resselgasse über Schwedenplatz U und Schwarzenbergplatz. Einstieg am Karlsplatz U (bei Linie 4A) möglich. Fahrgäste zwischen Börse und Schwedenplatz mit dem Ziel Prater Hauptallee müssen am Julius-Raab-Platz in einen anderen Zug der Linie 1 umsteigen. Linie D: Umleitung in Richtung Absberggasse zwischen Börse und Schwarzenbergplatz über Schwedenplatz U und Stubentor U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Voraussichtliche Dauer: 20:15 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Rathausplatz, Burgtheater.",2026-12-06T19:46:00.000+0100,2026-12-06T19:59:00.000+0100,47
 I20261206-0020,2026-12-06T18:59:41Z,2026-12-06T18:59:41Z,1,10,2,10: Schadhaftes Fahrzeug,Linie 10: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.,2026-12-06T19:53:00.000+0100,,
-R47-101,2026-12-06T18:59:41Z,2026-12-06T18:59:41Z,1,1,3,"Polizeieinsatz
-Betrieb ab Resselgasse (Karlsplatz >)",Polizeieinsatz Betrieb ab Resselgasse (Karlsplatz >),2026-12-06T19:49:45.000+0100,2026-12-06T20:49:00.000+0100,47
-R47-136,2026-12-06T18:59:41Z,2026-12-06T18:59:41Z,1,D,3,"Polizeieinsatz
-Betrieb ab Schwarzenbergplatz",Polizeieinsatz Betrieb ab Schwarzenbergplatz,2026-12-06T19:51:16.000+0100,2026-12-06T20:50:00.000+0100,47
-R17-171,2026-12-06T18:59:41Z,2026-12-21T16:18:18Z,2,71,3,"Fahrtbehinderung
-Schadhafter Lkw",Fahrtbehinderung Schadhafter Lkw,2026-12-21T16:34:42.000+0100,2026-12-21T17:34:00.000+0100,17
+R47-101,2026-12-06T18:59:41Z,2026-12-31T09:21:30Z,2,1,3,"Silvesterlauf
+Betrieb ab Karlsplatz >",Silvesterlauf Betrieb ab Karlsplatz >,2026-12-31T09:50:09.000+0100,2026-12-31T14:00:00.000+0100,47
+R47-136,2026-12-06T18:59:41Z,2026-12-31T09:21:30Z,2,D,3,"Silvesterlauf
+Betrieb ab Schwarzenbergplatz",Silvesterlauf Betrieb ab Schwarzenbergplatz,2026-12-31T09:44:39.000+0100,2026-12-31T14:00:00.000+0100,47
+R17-171,2026-12-06T18:59:41Z,2026-12-31T09:21:30Z,3,71,3,"Silvesterlauf
+Kein Betrieb",Silvesterlauf Kein Betrieb,2026-12-31T07:38:26.000+0100,2026-12-31T13:00:00.000+0100,17
 R79-171,2026-12-06T18:59:41Z,2026-12-06T18:59:41Z,1,71,3,"Polizeieinsatz
 Betrieb ab Schwarzenbergplatz",Polizeieinsatz Betrieb ab Schwarzenbergplatz,2026-12-06T19:51:46.000+0100,2026-12-06T20:51:00.000+0100,79
-R47-171,2026-12-06T18:59:41Z,2026-12-21T16:18:18Z,2,71,3,"Schadhafter Lkw
-Betrieb ab Schwarzenbergplatz",Schadhafter Lkw Betrieb ab Schwarzenbergplatz,2026-12-21T16:35:42.000+0100,2026-12-21T17:34:00.000+0100,47
+R47-171,2026-12-06T18:59:41Z,2026-12-31T09:21:30Z,3,71,3,"Silvesterlauf
+Betrieb ab Schwarzenbergplatz",Silvesterlauf Betrieb ab Schwarzenbergplatz,2026-12-31T07:38:56.000+0100,2026-12-31T13:00:00.000+0100,47
 ftazS_45,2026-12-07T01:05:23Z,2026-12-07T01:05:23Z,1,U3,1,Kardinal-Nagl-Platz,U3 Mittelbahnsteig - Ausgang Keinergasse,,,4902|4915
 ftazS_1031923,2026-12-07T01:05:23Z,2026-12-07T01:05:23Z,1,U1|U2|U4,1,Karlsplatz,U1 Mittelbahnsteig - Karlsplatzpassage (Aufzugsgruppe),,,
 I20261207-0010-F01,2026-12-07T09:47:49Z,2026-12-07T09:47:49Z,1,5,2,5: Falschparker,Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.,2026-12-07T10:06:00.000+0100,,
@@ -4239,7 +4239,7 @@ R3984-403,2026-12-12T08:56:10Z,2026-12-12T08:56:10Z,1,3A,3,"Einkaufssamstag
 Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:41:10.000+0100,2026-12-12T10:40:00.000+0100,3984
 R3986-403,2026-12-12T08:56:10Z,2026-12-12T08:56:10Z,1,3A,3,"Einkaufssamstag
 Kein Betrieb",Einkaufssamstag Kein Betrieb,2026-12-12T09:41:10.000+0100,2026-12-12T10:40:00.000+0100,3986
-ftazS_575,2026-12-13T00:52:05Z,2026-12-31T02:05:34Z,68,U4,1,Schönbrunn,U4 Bahnsteig Richtung Richtung Hütteldorf - Ausgang Schloß Schönbrunn,2027-01-22T01:15:00.000+0100,2027-01-22T05:15:00.000+0100,4426
+ftazS_575,2026-12-13T00:52:05Z,2026-12-31T09:21:30Z,69,U4,1,Schönbrunn,U4 Bahnsteig Richtung Richtung Hütteldorf - Ausgang Schloß Schönbrunn,2027-01-22T01:15:00.000+0100,2027-01-22T05:15:00.000+0100,4426
 I20261213-0013,2026-12-13T14:02:53Z,2026-12-13T14:02:53Z,1,42,2,42: Gleisschaden,Linie 42: Unregelmäßige Intervalle in beiden Richtungen. Grund: Gleisschaden.,2026-12-13T12:44:00.000+0100,,
 R2179-127,2026-12-13T14:02:53Z,2026-12-13T14:02:53Z,1,27,3,"Fahrtbehinderung
 Gleisschaden",Fahrtbehinderung Gleisschaden,2026-12-13T11:22:58.000+0100,2026-12-13T23:59:59.000+0100,2179
@@ -4444,10 +4444,10 @@ R1475-149,2026-12-19T17:26:24Z,2026-12-26T18:36:04Z,2,49,3,"Fremdunfall
 Betrieb ab Urban-Loritz-Platz",Fremdunfall Betrieb ab Urban-Loritz-Platz,2026-12-26T18:11:38.000+0100,2026-12-26T20:30:00.000+0100,1475
 R1476-149,2026-12-19T17:26:24Z,2026-12-26T18:36:04Z,2,49,3,"Fremdunfall
 Betrieb ab Urban-Loritz-Platz",Fremdunfall Betrieb ab Urban-Loritz-Platz,2026-12-26T18:11:38.000+0100,2026-12-26T20:30:00.000+0100,1476
-R1001-102,2026-12-19T17:26:24Z,2026-12-19T17:26:24Z,1,2,3,"Fahrtbehinderung
-Verkehrsunfall",Fahrtbehinderung Verkehrsunfall,2026-12-19T18:02:02.000+0100,2026-12-19T19:01:00.000+0100,1001
-R1002-102,2026-12-19T17:26:24Z,2026-12-19T17:26:24Z,1,2,3,"Fahrtbehinderung
-Verkehrsunfall",Fahrtbehinderung Verkehrsunfall,2026-12-19T18:02:02.000+0100,2026-12-19T19:01:00.000+0100,1002
+R1001-102,2026-12-19T17:26:24Z,2026-12-31T09:21:30Z,2,2,3,"Silvesterlauf
+Betrieb ab Heinestraße",Silvesterlauf Betrieb ab Heinestraße,2026-12-31T09:52:10.000+0100,2026-12-31T14:00:00.000+0100,1001
+R1002-102,2026-12-19T17:26:24Z,2026-12-31T09:21:30Z,2,2,3,"Silvesterlauf
+Betrieb ab Heinestraße",Silvesterlauf Betrieb ab Heinestraße,2026-12-31T09:52:10.000+0100,2026-12-31T14:00:00.000+0100,1002
 I20261219-0046,2026-12-19T20:25:02Z,2026-12-19T20:25:02Z,1,5,2,5: Fahrzeugausfall wegen Verunreinigung,Linie 5: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.,2026-12-19T20:06:00.000+0100,,
 ftazS_1031899,2026-12-20T08:03:52Z,2026-12-21T23:10:45Z,2,18,1,Südtiroler Platz-Hauptbahnhof,Fahrtrichtung 18 Schlachthausgasse - Zugang ÖBB Bahnsteig - Ausgang Favoritenstraße,2026-12-21T20:45:00.000+0100,2026-12-22T00:45:00.000+0100,847
 ftazS_19,2026-12-20T14:29:37Z,2026-12-21T16:18:18Z,6,U3,1,Erdberg,U3 Mittelbahnsteig - Ausgang Nottendorfer Straße (Town Town),2027-01-20T20:45:00.000+0100,2027-01-21T00:45:00.000+0100,4900|4917
@@ -4520,11 +4520,11 @@ I20261221-0024,2026-12-21T16:18:18Z,2026-12-21T16:18:18Z,1,2,2,2: Schadhafter LK
 I20261221-0027-F01,2026-12-21T16:18:18Z,2026-12-21T16:18:18Z,1,25,2,25: Verkehrsunfall,Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.,2026-12-21T16:54:00.000+0100,,
 I20261221-0012-F01-F01,2026-12-21T16:18:18Z,2026-12-21T16:18:18Z,1,U3,2,U3: Rettungseinsatz,Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.,2026-12-21T14:18:00.000+0100,2026-12-21T17:14:00.000+0100,4914
 I20261221-0013,2026-12-21T16:18:18Z,2026-12-21T16:18:18Z,1,10A,2,10A: Rettungseinsatz,Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.,2026-12-21T14:27:00.000+0100,,2953
-R17-101,2026-12-21T16:18:18Z,2026-12-21T16:18:18Z,1,1,3,"Schadhafter Lkw
-Betrieb ab Julius Raab Platz",Schadhafter Lkw Betrieb ab Julius Raab Platz,2026-12-21T16:33:12.000+0100,2026-12-21T17:32:00.000+0100,17
+R17-101,2026-12-21T16:18:18Z,2026-12-31T09:21:30Z,2,1,3,"Silvesterlauf
+Betrieb ab Hintere Zollamtsstraße",Silvesterlauf Betrieb ab Hintere Zollamtsstraße,2026-12-31T09:58:40.000+0100,2026-12-31T14:00:00.000+0100,17
 R2619-118,2026-12-21T16:18:18Z,2026-12-21T16:18:18Z,1,18,3,"Fahrtbehinderung
 wegen Rettungseinsatz",Fahrtbehinderung wegen Rettungseinsatz,2026-12-21T16:36:13.000+0100,2026-12-21T17:35:00.000+0100,2619
-ftazS_766,2026-12-21T23:10:45Z,2026-12-31T02:05:34Z,4,U3,1,Simmering,Zwischengeschoss - Ausgang Strachegasse,,,4937|4938
+ftazS_766,2026-12-21T23:10:45Z,2026-12-31T09:21:30Z,5,U3,1,Simmering,Zwischengeschoss - Ausgang Strachegasse,,,4937|4938
 ftazS_771,2026-12-21T23:10:45Z,2026-12-21T23:10:45Z,1,U2,1,Museumsquartier,Oberfläche - Passage - U2 Bahnsteig in Fahrtrichtung Karlsplatz,,,4211
 ftazS_510,2026-12-22T03:54:43Z,2026-12-22T03:54:43Z,1,U6,1,Dresdner Straße,U6 Mittelbahnsteig - Ausgang Pasettistraße,2027-01-20T20:45:00.000+0100,2027-01-21T00:45:00.000+0100,4642|4649
 ftazS_772,2026-12-22T03:54:43Z,2026-12-22T03:54:43Z,1,U2,1,Museumsquartier,Oberfläche - Passage - U2 Bahnsteig in Fahrtrichtung Seestadt,,,4204
@@ -4798,3 +4798,23 @@ R2025-571,2026-12-31T02:05:34Z,2026-12-31T02:05:34Z,1,N71,3,"Fahrtbehinderung
 wegen Polizeieinsatz",Fahrtbehinderung wegen Polizeieinsatz,2026-12-31T02:34:35.000+0100,2026-12-31T03:33:00.000+0100,2025
 R5815-571,2026-12-31T02:05:34Z,2026-12-31T02:05:34Z,1,N71,3,"Fahrtbehinderung
 wegen Polizeieinsatz",Fahrtbehinderung wegen Polizeieinsatz,2026-12-31T02:34:37.000+0100,2026-12-31T03:33:00.000+0100,5815
+I20261231-0005,2026-12-31T09:21:30Z,2026-12-31T09:21:30Z,1,1|2|D|71|1A|2A|3A,2,"1, 2, D, 71, 1A, 2A, 3A: Veranstaltung","Linie 1: Umleitung in beiden Richtungen zwischen Kliebergasse und Hintere Zollamtsstraße über Landstraße S U und Hauptbahnhof S U (Strecke Linien O und 18). Linie 2: Kein Betrieb zwischen Parlament, U Volkstheater und Heinestraße. Weiterfahrt ab Heinestraße bis Praterstern S U. Linie D: Kein Betrieb zwischen Börse und Schwarzenbergplatz. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Derzeit ist ein Betrieb der Linie 1A nicht möglich. Derzeit ist ein Betrieb der Linie 2A nicht möglich. Derzeit ist ein Betrieb der Linie 3A nicht möglich. Ersatz: Linien U1, U2, U3, U4. Voraussichtliche Dauer: 13:00 Uhr. Grund: Veranstaltung im Bereich Ringstraße.",2026-12-31T09:46:00.000+0100,,
+I20261231-0006,2026-12-31T09:21:30Z,2026-12-31T09:21:30Z,1,U3,2,U3: Schadhaftes Fahrzeug,Die Linie U3 fährt derzeit zwischen den Stationen Volkstheater und Zieglergasse in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 10:45 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Neubaugasse.,2026-12-31T09:58:00.000+0100,,
+R1020-102,2026-12-31T09:21:30Z,2026-12-31T09:21:30Z,1,2,3,"Silvesterlauf
+Betrieb ab Parlament, Volkstheater >","Silvesterlauf Betrieb ab Parlament, Volkstheater >",2026-12-31T09:42:09.000+0100,2026-12-31T14:30:00.000+0100,1020
+R1019-102,2026-12-31T09:21:30Z,2026-12-31T09:21:30Z,1,2,3,"Silvesterlauf
+Betrieb ab Parlament, Volkstheater >","Silvesterlauf Betrieb ab Parlament, Volkstheater >",2026-12-31T09:42:09.000+0100,2026-12-31T14:30:00.000+0100,1019
+R41-101,2026-12-31T09:21:30Z,2026-12-31T09:21:30Z,1,1,3,"Silvesterlauf
+Betrieb ab Karlsplatz >",Silvesterlauf Betrieb ab Karlsplatz >,2026-12-31T09:50:09.000+0100,2026-12-31T14:00:00.000+0100,41
+R42-101,2026-12-31T09:21:30Z,2026-12-31T09:21:30Z,1,1,3,"Silvesterlauf
+Betrieb ab Karlsplatz >",Silvesterlauf Betrieb ab Karlsplatz >,2026-12-31T09:50:09.000+0100,2026-12-31T14:00:00.000+0100,42
+R43-101,2026-12-31T09:21:30Z,2026-12-31T09:21:30Z,1,1,3,"Silvesterlauf
+Betrieb ab Karlsplatz >",Silvesterlauf Betrieb ab Karlsplatz >,2026-12-31T09:50:09.000+0100,2026-12-31T14:00:00.000+0100,43
+R44-101,2026-12-31T09:21:30Z,2026-12-31T09:21:30Z,1,1,3,"Silvesterlauf
+Betrieb ab Karlsplatz >",Silvesterlauf Betrieb ab Karlsplatz >,2026-12-31T09:50:09.000+0100,2026-12-31T14:00:00.000+0100,44
+R133-102,2026-12-31T09:21:30Z,2026-12-31T09:21:30Z,1,2,3,"Silvesterlauf
+Betrieb ab Heinestraße",Silvesterlauf Betrieb ab Heinestraße,2026-12-31T09:52:09.000+0100,2026-12-31T14:00:00.000+0100,133
+R1003-102,2026-12-31T09:21:30Z,2026-12-31T09:21:30Z,1,2,3,"Züge halten
+in der Heinestraße",Züge halten in der Heinestraße,2026-12-31T09:52:40.000+0100,2026-12-31T14:00:00.000+0100,1003
+R23-101,2026-12-31T09:21:30Z,2026-12-31T09:21:30Z,1,1,3,"Silvesterlauf
+Betrieb ab Hintere Zollamtsstraße",Silvesterlauf Betrieb ab Hintere Zollamtsstraße,2026-12-31T10:02:41.000+0100,2026-12-31T14:00:00.000+0100,23
